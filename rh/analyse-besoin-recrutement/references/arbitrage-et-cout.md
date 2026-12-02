@@ -1,0 +1,8 @@
+# Comparaison des options et coût
+
+Comparer les options sur un horizon explicite (ex. douze mois) et à service rendu comparable. Pour chaque option : capacité ajoutée après montée en charge, date de disponibilité, coût ponctuel, coût récurrent, contraintes, risques et mesures de mitigation.
+Coût incrémental du recrutement = rémunération brute + cotisations employeur attestées + avantages + coûts directs additionnels (recrutement, équipement, formation) sur l'horizon. Éviter les doubles comptes, préciser si les montants incluent taxes et distinguer salaire annuel contractuel de dépenses au prorata d'entrée. Ne jamais substituer un taux patronal supposé à une estimation RH/paie. Si seuls certains montants sont connus, produire un sous-total documenté, sans l'appeler coût complet.
+Pour un renfort temporaire, utiliser devis et durée ; pour une réorganisation, inclure coût de transition, capacité libérée et risque de transfert de charge. Ne pas monétiser des gains non établis. La mobilité interne ne doit pas être décidée au niveau individuel par le skill.
+Présenter scénario bas/central/haut uniquement si les hypothèses varient explicitement. Les options non comparables restent séparées. Demander au manager de confirmer service attendu, RH la modalité juridique, finance le budget.
+
+Référence métier : Apec, responsable du recrutement, https://www.apec.fr/tous-nos-metiers/ressources-humaines/responsable-du-recrutement.html ; conseils sur la redéfinition du besoin https://www.apec.fr/recruteur/recruter/diffuser-une-offre/fiches-conseils/vous-ne-recevez-pas-de-candidatures-adequates--quels-sont-les-leviers-daction.html (consultés le 02/12/2026).
