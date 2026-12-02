@@ -1,0 +1,14 @@
+{
+  "mode": "flux",
+  "agregats_autorises": true,
+  "donnees": {
+    "debut": 100,
+    "fin": 110,
+    "entrees": 30,
+    "sorties": 20,
+    "ajustement": 0,
+    "moyen": 105,
+    "methode_moyen": "observe",
+    "demissions": 12
+  }
+}

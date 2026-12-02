@@ -1,0 +1,25 @@
+{
+  "mode": "reporting",
+  "agregats_autorises": true,
+  "donnees": {
+    "flux": {
+      "debut": 100,
+      "fin": 110,
+      "entrees": 30,
+      "sorties": 20,
+      "ajustement": 0,
+      "moyen": 105,
+      "methode_moyen": "observe",
+      "demissions": 12
+    },
+    "indicateurs": {
+      "heures_prevues": 10000,
+      "heures_absence": 450,
+      "heures_formation": 210,
+      "etp_moyen": 105,
+      "masse_brute": 420000,
+      "formations_realisees": 8,
+      "formations_exigibles": 10
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "mode": "projection",
+  "agregats_autorises": true,
+  "donnees": {
+    "debut": 100,
+    "etapes": [
+      {
+        "periode": "2027",
+        "entrees": 20,
+        "sorties": 10,
+        "transferts_nets": 0,
+        "ajustement": 0,
+        "cible": 115
+      },
+      {
+        "periode": "2028",
+        "entrees": 10,
+        "sorties": 5,
+        "transferts_nets": 0,
+        "ajustement": 0,
+        "cible": 120
+      }
+    ]
+  }
+}
