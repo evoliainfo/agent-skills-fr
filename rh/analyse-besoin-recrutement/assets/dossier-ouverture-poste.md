@@ -1,0 +1,11 @@
+# Demande d'ouverture de poste — brouillon à valider
+- Service / responsable fonctionnel / date / horizon :
+- Origine et résultat métier attendu :
+- Situation actuelle : sources, volumes, capacité, hypothèses.
+- Écart : formule, unité, scénarios, limites.
+- Alternatives : option | couverture | délai | coût sourcé | risques | prérequis.
+- Option proposée et motifs :
+- Finalité du poste / résultats / compétences essentielles / compétences acquérables :
+- Enveloppe connue / montant à confirmer / responsable :
+- Décisions attendues (manager, RH, finance) / prochaine échéance :
+- Points non vérifiés :

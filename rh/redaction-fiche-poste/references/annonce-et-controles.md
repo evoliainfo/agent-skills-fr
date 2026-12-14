@@ -1,0 +1,8 @@
+# Transformer une fiche en annonce
+
+Rédiger une annonce lisible : intitulé non ambigu, présentation factuelle, contexte du recrutement, missions prioritaires, conditions confirmées, compétences nécessaires, éléments réellement proposés par l'employeur et processus connu. Employer une rédaction inclusive, sans surenchère marketing.
+Ne pas publier d'information trompeuse ou de préférence discriminatoire. Les mentions légales et règles de transparence salariale peuvent évoluer : vérifier les textes en vigueur et les règles sectorielles avant diffusion. Ne pas déclarer qu'une annonce est juridiquement conforme. Ne pas inventer une fourchette, même pour rendre l'offre attractive.
+Exemples de révision : « jeune et dynamique » → supprimer la référence à l'âge et décrire la charge/rythme justifiés ; « habiter à moins de 20 km » → indiquer la présence sur site requise ; « français langue maternelle » → niveau de maîtrise nécessaire à une activité identifiée, sous réserve de validation ; « 5 ans minimum » → compétence observable si la durée n'est pas justifiée. Ne pas transformer ces exemples en nouvelles exigences.
+Contrôler si le vocabulaire contient des conditions sans lien avec les missions, des promesses non documentées, des incohérences contrat/lieu/horaires, des données de personnes, des éléments confidentiels. Faire relire par manager et RH.
+
+Sources : Apec https://www.apec.fr/recruteur/recruter/diffuser-une-offre/fiches-conseils/bien-rediger-son-offre-pour-mieux-recruter.html ; Entreprendre Service Public https://entreprendre.service-public.gouv.fr/vosdroits/F23107 (02/12/2026).

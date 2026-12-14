@@ -1,0 +1,13 @@
+{
+  "agregats_autorises": true,
+  "donnees": {
+    "heures_prevues": 10000,
+    "heures_absence": 450,
+    "effectif_moyen": 100,
+    "episodes_debutes": 30,
+    "personnes_exposees": 110,
+    "personnes_absentes": 22,
+    "episodes_clos_cohorte": 20,
+    "heures_cohorte_close": 300
+  }
+}

@@ -1,0 +1,5 @@
+# Inventaire des emplois et capacité
+Partir des activités et résultats métier ; distinguer famille d'emploi, métier, emploi-type, poste budgété, poste occupé et personne physique. Un poste à temps partiel ne vaut pas un ETP ; un poste vacant n'est pas une personne. Un salarié peut contribuer à plusieurs activités : ne pas sommer les nombres de personnes par compétence.
+Table : code métier, activité, résultats, volume actuel, unité, source/date, qualification requise, couverture collective, criticité et facteurs d'évolution. Les référentiels ROME/RNCP apportent des repères mais ne démontrent ni adéquation au poste ni habilitation. Utiliser la méthode RH-06 si installée, sans dépendance obligatoire.
+Recenser les tensions : capacité insuffisante, compétences rares, dépendance à un processus, délais de formation, exigences réglementaires. Éviter les prédictions de départ par âge, santé ou performance. Les départs attendus sont des hypothèses collectives attestées, pas des inférences sur des individus.
+Vérifier cohérence stocks RH, postes autorisés, budget et activité ; expliquer les différences plutôt que forcer l'égalité entre des mesures distinctes.
