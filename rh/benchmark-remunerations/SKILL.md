@@ -3,7 +3,7 @@ name: benchmark-remunerations
 description: 'Construit un benchmark salarial de marché par métier, zone et niveau de responsabilité à partir de sources publiques ou agrégées : normalisation en brut annuel EQTP, médianes, quartiles et limites. Ne fixe pas de rémunération individuelle.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-04"
   langue: "fr"
 ---

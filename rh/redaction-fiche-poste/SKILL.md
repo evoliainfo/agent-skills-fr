@@ -3,7 +3,7 @@ name: redaction-fiche-poste
 description: 'Crée ou révise une fiche de poste interne et, sur demande, une offre d’emploi distincte : missions, responsabilités, objectifs, compétences nécessaires, conditions et contrôle de non-discrimination. Utiliser à partir d’un besoin validé ou d’un brief manager.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-02"
   langue: "fr"
 ---

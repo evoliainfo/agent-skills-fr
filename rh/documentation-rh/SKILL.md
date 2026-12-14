@@ -3,7 +3,7 @@ name: documentation-rh
 description: 'Crée et révise des procédures RH, FAQ, modèles vierges, guides internes, cartographies documentaires et registres de versions. Vérifie le périmètre français, les sources et la conservation sans certifier la conformité ni rédiger de décisions individuelles.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-15"
   langue: "fr"
 ---

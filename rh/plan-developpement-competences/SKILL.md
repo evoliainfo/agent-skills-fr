@@ -3,7 +3,7 @@ name: plan-developpement-competences
 description: 'Construit un plan de développement des compétences collectif : besoins métier, formations obligatoires et autres actions, objectifs pédagogiques, budget, calendrier, financements à confirmer et évaluation. Pour RH et managers du secteur privé français.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-07"
   langue: "fr"
 ---

@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collection 01 : Finance & contrôle de gestion
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -19,6 +19,33 @@ Les liens de téléchargement ci-dessus et dans le tableau permettent de récup�
 | Prévision de trésorerie | Projeter les flux et simuler les tensions de liquidité | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/finance-v1.0.0-rc3-mit/Prevision_de_tresorerie_RC3.zip) |
 | Analyse de rentabilité | Analyser marges, coûts, seuils et décisions | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/finance-v1.0.0-rc3-mit/Analyse_de_rentabilite_RC3.zip) |
 | Reporting financier | Produire une synthèse de gestion et des KPI | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/finance-v1.0.0-rc3-mit/Reporting_financier_RC3.zip) |
+
+
+## Collection 02 - Ressources humaines
+
+**[Pack RH complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/Pack_RH_RC1.zip)** · **[Guide RH (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/Guide_installation_et_utilisation_RH.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/rh-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : 15 compétences, 89 cas de calcul distincts réussis ; tests natifs et validation métier/juridique indépendante non réalisés. Décompressez le pack global puis importez les ZIP individuels. Les outils ne prennent aucune décision individuelle.
+
+| Compétence | ZIP individuel |
+|---|---|
+| RH-01 - Analyse du besoin de recrutement | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-01_analyse_besoin_recrutement_RC1.zip) |
+| RH-02 - Rédaction de fiches de poste | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-02_redaction_fiche_poste_RC1.zip) |
+| RH-03 - Préparation des entretiens | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-03_preparation_entretiens_RC1.zip) |
+| RH-04 - Benchmark des rémunérations | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-04_benchmark_remunerations_RC1.zip) |
+| RH-05 - Onboarding | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-05_onboarding_RC1.zip) |
+| RH-06 - Gestion des compétences | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-06_gestion_competences_RC1.zip) |
+| RH-07 - Plan de développement des compétences | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-07_plan_developpement_competences_RC1.zip) |
+| RH-08 - Entretiens annuels et EPP | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-08_entretiens_annuels_RC1.zip) |
+| RH-09 - GEPP | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-09_gepp_RC1.zip) |
+| RH-10 - Reporting RH | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-10_reporting_rh_RC1.zip) |
+| RH-11 - Analyse du turnover | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-11_analyse_turnover_RC1.zip) |
+| RH-12 - Analyse de l'absentéisme | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-12_analyse_absenteisme_RC1.zip) |
+| RH-13 - QVCT | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-13_qvct_RC1.zip) |
+| RH-14 - Marque employeur | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-14_marque_employeur_RC1.zip) |
+| RH-15 - Documentation RH | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-15_documentation_rh_RC1.zip) |
+
+[Catalogue et méthodes RH](rh/README.md) · [Recette RC1](rh/recette/recette-rc1.md)
 
 ## Commencer
 

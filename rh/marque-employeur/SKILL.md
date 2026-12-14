@@ -3,7 +3,7 @@ name: marque-employeur
 description: 'Construit une stratégie de marque employeur et de communication RH : audit de l’expérience, promesse employeur fondée sur preuves, messages, parcours candidat, calendrier éditorial et indicateurs agrégés. Ne publie pas ni ne fabrique de témoignages.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-14"
   langue: "fr"
 ---

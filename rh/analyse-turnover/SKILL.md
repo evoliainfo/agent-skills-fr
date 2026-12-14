@@ -3,7 +3,7 @@ name: analyse-turnover
 description: 'Analyse le turnover et les mouvements de personnel sur données agrégées : taux de sortie et rotation, démissions, segmentation comparable, rétention par cohorte si disponible, causes et actions collectives. Pas de prédiction individuelle.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-11"
   langue: "fr"
 ---

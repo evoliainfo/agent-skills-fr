@@ -3,7 +3,7 @@ name: qvct
 description: 'Structure une démarche de qualité de vie et des conditions de travail (QVCT) : dialogue sur le travail réel, diagnostic collectif, expérimentations, prévention et suivi. Ne diagnostique pas la santé ni ne certifie le DUERP.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-13"
   langue: "fr"
 ---

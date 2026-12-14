@@ -3,7 +3,7 @@ name: reporting-rh
 description: 'Produit un reporting social et tableau de bord RH à partir d’agrégats : effectifs, ETP, flux, rotation, absences, formation, masse salariale, écarts et commentaire décisionnel. Contrôle les sources et rapprochements ; ne remplace pas une déclaration légale.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-10"
   langue: "fr"
 ---

@@ -3,7 +3,7 @@ name: gestion-competences
 description: 'Construit des référentiels de compétences par métier, matrices de couverture agrégées, niveaux observables et cartographies des besoins. Utiliser pour organiser les compétences d''une équipe ou d''un poste, sans évaluer ni classer les salariés.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-06"
   langue: "fr"
 ---

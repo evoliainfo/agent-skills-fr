@@ -3,7 +3,7 @@ name: onboarding
 description: 'Construit un parcours d’intégration de nouveaux salariés : pré-arrivée, accueil, sécurité, accès, tutorat, objectifs 30/60/90 jours et points de suivi. Prépare des checklists et plans par rôle, sans exécuter d’actions RH.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-05"
   langue: "fr"
 ---

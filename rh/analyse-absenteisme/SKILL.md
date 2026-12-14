@@ -3,7 +3,7 @@ name: analyse-absenteisme
 description: 'Analyse l’absentéisme collectif et ses évolutions : taux en heures, fréquence des débuts d’absence, part des personnes absentes, durée des épisodes clos, comparaisons et prévention. N’analyse pas les dossiers médicaux ni les comportements individuels.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-12"
   langue: "fr"
 ---

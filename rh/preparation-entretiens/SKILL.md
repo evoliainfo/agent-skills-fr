@@ -3,7 +3,7 @@ name: preparation-entretiens
 description: 'Prépare un entretien de recrutement structuré : objectifs, questions comportementales et mises en situation liées au poste, guide recruteur, grille vierge de preuves et déroulé. À utiliser avant un entretien, sans noter ni classer les candidats.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-03"
   langue: "fr"
 ---

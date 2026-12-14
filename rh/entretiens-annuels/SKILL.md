@@ -3,7 +3,7 @@ name: entretiens-annuels
 description: 'Prépare les campagnes d’entretiens annuels d’évaluation : trames vierges, objectifs professionnels, questions, calendrier et suivi collectif. Distingue l’entretien de parcours professionnel (EPP) et les autres entretiens obligatoires. Ne note ni n’évalue les personnes.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-08"
   langue: "fr"
 ---

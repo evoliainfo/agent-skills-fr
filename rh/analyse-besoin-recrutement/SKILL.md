@@ -3,7 +3,7 @@ name: analyse-besoin-recrutement
 description: 'Cadre un besoin de recrutement, une création ou un remplacement de poste : charge, capacité, alternatives, compétences, coût et dossier de validation du besoin. À utiliser avant la fiche de poste ou la demande d’ouverture de recrutement.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-01"
   langue: "fr"
 ---

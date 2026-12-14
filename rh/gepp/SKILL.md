@@ -3,7 +3,7 @@ name: gepp
 description: 'Construit une démarche GEPP/GPEC : cartographie des emplois, scénarios d’effectifs, besoins de compétences, écarts, trajectoires et plan d’action collectif. Analyse organisationnelle, sans décisions individuelles ni conformité déclarée.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc1"
   reference: "RH-09"
   langue: "fr"
 ---
