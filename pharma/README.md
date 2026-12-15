@@ -10,4 +10,6 @@ Version alpha, France, développement commercial en officine. Cinq compétences 
 | DP-04 | Pilotage sell-in et sell-out | Alpha |
 | DP-05 | Reporting commercial et objectifs | Alpha |
 
-Les moteurs déterministes seront identiques dans les quatre compétences quantitatives ; les scripts n'accèdent à aucun CRM ni outil de cartographie. Pas de publication stable ni de prétention de validation native ou juridique. Licence MIT pour contenus originaux.
+Les moteurs déterministes sont identiques dans les quatre compétences quantitatives ; les scripts n'accèdent à aucun CRM ni outil de cartographie. Pas de publication stable ni de prétention de validation native ou juridique. Licence MIT pour contenus originaux.
+
+Recette du 15/12/2026 : 41 tests Python réussis depuis un clone du dépôt, 4 exemples CLI réussis. Voir [recette alpha](recette/recette-alpha-15-12.md). Les 33 cas comportementaux restent à exécuter.
