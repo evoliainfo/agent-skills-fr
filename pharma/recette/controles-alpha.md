@@ -1,0 +1,2 @@
+# Contrôles de construction — 15/12/2026
+30/30 contrôles ciblés exécutés avant commit (nom, description, références internes explicites, licence, cadre, longueur). 33 scénarios comportementaux documentés, non exécutés. Suite Python ajoutée, à exécuter depuis un clone avant toute affirmation de réussite. Revue métier/réglementaire indépendante, vérification exhaustive des sources, essais natifs et conditionnement à réaliser.

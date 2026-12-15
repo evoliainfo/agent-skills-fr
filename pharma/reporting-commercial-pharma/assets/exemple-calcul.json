@@ -1,0 +1,16 @@
+{
+  "mode": "reporting",
+  "donnees": {
+    "ca": 90000,
+    "objectif": 100000,
+    "reference": 80000,
+    "visites_planifiees": 40,
+    "visites_plan_realisees": 35,
+    "comptes_eligibles": 50,
+    "comptes_visites": 30,
+    "cohorte_visites": 25,
+    "cohorte_convertis": 10,
+    "supplement_scenario": 15000
+  },
+  "agregats_autorises": true
+}

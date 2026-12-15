@@ -1,0 +1,52 @@
+{
+  "mode": "secteur",
+  "donnees": {
+    "comptes": [
+      {
+        "code": "FICTIF-1",
+        "ca": 100,
+        "reference": 100,
+        "visite": true,
+        "actif": true
+      },
+      {
+        "code": "FICTIF-2",
+        "ca": 80,
+        "reference": 80,
+        "visite": true,
+        "actif": true
+      },
+      {
+        "code": "FICTIF-3",
+        "ca": 60,
+        "reference": 60,
+        "visite": true,
+        "actif": true
+      },
+      {
+        "code": "FICTIF-4",
+        "ca": 40,
+        "reference": 40,
+        "visite": false,
+        "actif": true
+      },
+      {
+        "code": "FICTIF-5",
+        "ca": 20,
+        "reference": 20,
+        "visite": false,
+        "actif": true
+      },
+      {
+        "code": "FICTIF-6",
+        "ca": 0,
+        "reference": 0,
+        "visite": false,
+        "actif": false
+      }
+    ],
+    "top_k": 3,
+    "univers_complet": true
+  },
+  "agregats_autorises": true
+}
