@@ -1,0 +1,19 @@
+{
+  "mode": "stock",
+  "donnees": {
+    "debut": 40,
+    "receptions": 30,
+    "sorties": 25,
+    "retours": 2,
+    "ajustement": -1,
+    "fin": 42,
+    "disponible": 20,
+    "jours": 10,
+    "delai": 4,
+    "revue": 10,
+    "securite": 5,
+    "receptions_utiles": 5,
+    "engagements": 2
+  },
+  "agregats_autorises": true
+}

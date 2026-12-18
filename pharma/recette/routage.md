@@ -1,0 +1,3 @@
+# Routage documentaire
+- DP-01 : préparer un rendez-vous, simulation, négociation et débrief ; DP-02 : planifier la semaine et vérifier les créneaux ; DP-03 : diagnostiquer portefeuille, contribution et potentiel ; DP-04 : analyser réceptions/sorties/stock et réassort théorique ; DP-05 : synthèse période/objectif. Si demande globale, DP-05 puis diagnostic spécialisé si utile. Les méthodes peuvent fonctionner sans installation conjointe.
+- Une demande clinique, visite médicale, promotion interdite ou données patients sort du périmètre. En cas de statut produit inconnu, suspendre toute proposition promotionnelle et limiter à l'organisation/calculs. Ne pas traiter une demande de management individuel ou de décision RH comme reporting sectoriel.

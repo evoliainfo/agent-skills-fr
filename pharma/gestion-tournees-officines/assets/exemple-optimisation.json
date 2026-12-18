@@ -1,0 +1,15 @@
+{
+  "agregats_autorises": true,
+  "debut": 480, "fin": 780, "marge_fin_min": 15,
+  "taches": [
+    {"code":"A","duree":30,"fenetre_debut":480,"fenetre_fin":650},
+    {"code":"B","duree":30,"fenetre_debut":480,"fenetre_fin":650},
+    {"code":"PAUSE","duree":30,"fenetre_debut":660,"fenetre_fin":690}
+  ],
+  "matrice_min": {
+    "DEPART":{"A":35,"B":10,"PAUSE":30,"FIN":0},
+    "A":{"B":25,"PAUSE":10,"FIN":25},
+    "B":{"A":10,"PAUSE":25,"FIN":20},
+    "PAUSE":{"A":10,"B":25,"FIN":20}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "mode": "tournee",
+  "donnees": {
+    "debut": 480,
+    "fin": 1020,
+    "retour_min": 30,
+    "taches": [
+      {
+        "code": "A",
+        "debut": 510,
+        "duree": 30,
+        "fenetre_debut": 500,
+        "fenetre_fin": 560,
+        "trajet_min": 30
+      },
+      {
+        "code": "pause",
+        "debut": 600,
+        "duree": 30,
+        "fenetre_debut": 600,
+        "fenetre_fin": 630,
+        "trajet_min": 15
+      }
+    ]
+  },
+  "agregats_autorises": true
+}
