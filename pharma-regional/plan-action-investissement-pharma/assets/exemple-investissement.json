@@ -1,0 +1,57 @@
+{
+  "autorise": true,
+  "mode": "portefeuille",
+  "donnees": {
+    "budget": 20000,
+    "reserve_obligatoire": 4000,
+    "plancher_prudent": 0,
+    "effets_non_redondants": true,
+    "initiatives": [
+      {
+        "code": "SERVICE_A",
+        "eligible_confirmee": true,
+        "groupe_exclusif": "SERVICE",
+        "cout": 7000,
+        "contribution_prudente": 8000,
+        "contribution_centrale": 15000,
+        "contribution_haute": 19000
+      },
+      {
+        "code": "SERVICE_B",
+        "eligible_confirmee": true,
+        "groupe_exclusif": "SERVICE",
+        "cout": 5000,
+        "contribution_prudente": 4500,
+        "contribution_centrale": 11000,
+        "contribution_haute": 14000
+      },
+      {
+        "code": "FORMATION",
+        "eligible_confirmee": true,
+        "groupe_exclusif": null,
+        "cout": 6000,
+        "contribution_prudente": 5000,
+        "contribution_centrale": 12000,
+        "contribution_haute": 16000
+      },
+      {
+        "code": "LOGISTIQUE",
+        "eligible_confirmee": true,
+        "groupe_exclusif": null,
+        "cout": 3000,
+        "contribution_prudente": 3500,
+        "contribution_centrale": 6500,
+        "contribution_haute": 9000
+      },
+      {
+        "code": "NON_VALIDE",
+        "eligible_confirmee": false,
+        "groupe_exclusif": null,
+        "cout": 1000,
+        "contribution_prudente": 10000,
+        "contribution_centrale": 20000,
+        "contribution_haute": 30000
+      }
+    ]
+  }
+}

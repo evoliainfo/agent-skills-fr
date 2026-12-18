@@ -1,0 +1,39 @@
+{
+  "autorise": true,
+  "bloc_minutes": 60,
+  "renfort_disponible": 24,
+  "secteurs": [
+    {
+      "code": "NORD",
+      "charge": 100,
+      "capacite_locale": 75,
+      "minimum_service": 85,
+      "plafond_renfort": 18,
+      "priorite": 2
+    },
+    {
+      "code": "SUD",
+      "charge": 90,
+      "capacite_locale": 70,
+      "minimum_service": 76,
+      "plafond_renfort": 14,
+      "priorite": 3
+    },
+    {
+      "code": "EST",
+      "charge": 80,
+      "capacite_locale": 78,
+      "minimum_service": 78,
+      "plafond_renfort": 4,
+      "priorite": 1
+    },
+    {
+      "code": "OUEST",
+      "charge": 65,
+      "capacite_locale": 61,
+      "minimum_service": 63,
+      "plafond_renfort": 6,
+      "priorite": 1
+    }
+  ]
+}

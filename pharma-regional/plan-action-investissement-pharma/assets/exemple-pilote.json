@@ -1,0 +1,11 @@
+{
+  "autorise": true,
+  "mode": "pilote",
+  "donnees": {
+    "bases_comparables_tendances_examinees": true,
+    "avant_pilote": 70,
+    "apres_pilote": 84,
+    "avant_comparaison": 72,
+    "apres_comparaison": 77
+  }
+}
