@@ -17,5 +17,8 @@ Corrections après les passes : distinction marge totale/marge après retour, ca
 ## Sources et limites
 Revue documentaire ciblée des sources CSP L5122-1/L5122-9, HAS, EUR-Lex 2016/127 et 609/2013, CNIL, CSP relatif aux avantages ; benchmark séparé. Pas de revue réglementaire indépendante exhaustive des catégories ni de certification. Le recours à un professionnel habilité et la politique de l'entreprise priment. Pas de tests natifs Claude, Cowork ou ChatGPT ni mesure contre les logiciels du benchmark. Préversion pour évaluation, non pour décision autonome sur données sensibles.
 
+## Portabilité
+Le premier contrôle Windows a détecté une sortie JSON accentuée encodée selon la locale ; les trois calculateurs CLI et le moteur partagé forcent maintenant UTF-8 en sortie/erreur, et les tests lisent UTF-8 explicitement. Refaire la recette Windows et vérifier chaque archive après correction.
+
 ## Conditions de distribution
 ZIP individuels autonomes, pack global, guide PDF, notes et empreintes ; contrôler structure, références, tests extraits et intégrité de chaque fichier avant publication. Finance et RH hors périmètre.

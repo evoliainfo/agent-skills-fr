@@ -55,7 +55,7 @@ class Routing(unittest.TestCase):
         self.d["taches"]*=3
         with self.assertRaises(ValueError): m.optimize(self.d)
     def test_cli(self):
-        result=subprocess.run([sys.executable,str(p),str(p.parent.parent/"assets/exemple-optimisation.json")],capture_output=True,text=True)
+        result=subprocess.run([sys.executable,str(p),str(p.parent.parent/"assets/exemple-optimisation.json")],capture_output=True,text=True,encoding="utf-8")
         self.assertEqual(result.returncode,0);self.assertEqual(json.loads(result.stdout)["trajets_min"],50)
     def test_single(self):
         self.d["taches"]=[self.d["taches"][0]]

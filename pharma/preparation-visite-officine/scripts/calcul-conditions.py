@@ -33,6 +33,9 @@ def result(p,q,fees,net,rounding):
             "remise_equivalente_pct":None if p==0 else str((100*(1-net/p)).quantize(Decimal("0.0001"),rounding=ROUND_HALF_UP)),
             "arrondi":rounding,"limite":"Simulation de conditions attestées. Pas de validation des remises, prix de revente, TVA, marge ou ristourne différée."}
 def main():
+    # JSON CLI portable, y compris sous Windows.
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     try:
         if len(sys.argv)!=2: raise ValueError("Usage : python calcul-conditions.py donnees.json")
         with open(sys.argv[1],encoding="utf-8") as f: print(json.dumps(compute(json.load(f)),ensure_ascii=False,indent=2))

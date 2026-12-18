@@ -85,7 +85,7 @@ class TestPharma(unittest.TestCase):
     def test_cli(self):
         with tempfile.TemporaryDirectory() as tmp:
             q=pathlib.Path(tmp)/"data.json";q.write_text(json.dumps(dict(mode="reporting",donnees=self.r,agregats_autorises=True)))
-            r=subprocess.run([sys.executable,str(p),str(q)],capture_output=True,text=True)
+            r=subprocess.run([sys.executable,str(p),str(q)],capture_output=True,text=True,encoding="utf-8")
             self.assertEqual(r.returncode,0);self.assertEqual(json.loads(r.stdout)["resultats"]["atteinte_pct"],90)
             q.write_text("{}");self.assertEqual(subprocess.run([sys.executable,str(p),str(q)],capture_output=True).returncode,2)
 if __name__=="__main__": unittest.main(verbosity=2)

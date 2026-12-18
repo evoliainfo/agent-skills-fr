@@ -30,7 +30,7 @@ class Conditions(unittest.TestCase):
     def test_bad_schema(self):
         with self.assertRaises(ValueError):m.compute(dict(self.d,client="nom"))
     def test_cli(self):
-        r=subprocess.run([sys.executable,str(p),str(p.parent.parent/"assets/exemple-conditions.json")],capture_output=True,text=True)
+        r=subprocess.run([sys.executable,str(p),str(p.parent.parent/"assets/exemple-conditions.json")],capture_output=True,text=True,encoding="utf-8")
         self.assertEqual(r.returncode,0);self.assertEqual(json.loads(r.stdout)["total_ht"],"171.00")
     def test_excess_precision(self):
         with self.assertRaises(ValueError):m.compute(dict(self.d,prix_base_ht="0.0000001"))

@@ -121,6 +121,9 @@ def encode(v):
     raise TypeError("Type JSON invalide")
 
 def main():
+    # JSON CLI portable, y compris sous Windows.
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     try:
         if len(sys.argv)!=2: raise ValueError("Usage : python calculs-pharma.py donnees.json")
         with open(sys.argv[1],encoding="utf-8") as file: print(json.dumps(calculate(json.load(file)),default=encode,ensure_ascii=False,allow_nan=False,indent=2))

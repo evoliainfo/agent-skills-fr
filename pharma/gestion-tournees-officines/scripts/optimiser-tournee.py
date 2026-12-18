@@ -78,6 +78,9 @@ def optimize(d):
             "ordres_faisables":feasible,
             "limite":"Minimum exact de trajet statique parmi les permutations de toutes les tâches fournies, puis retour le plus tôt; pas de trafic temps réel, ni contrôle des pauses légales."}
 def main():
+    # JSON CLI portable, y compris sous Windows.
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     try:
         if len(sys.argv)!=2: raise ValueError("Usage : python optimiser-tournee.py donnees.json")
         with open(sys.argv[1],encoding="utf-8") as f:
