@@ -56,7 +56,13 @@ def secteur(d):
     top=None
     if t is not None and t>0 and all(x>=0 for x in cas) and d["top_k"]<=len(cas):
         top=ratio(sum(sorted(cas,reverse=True)[:d["top_k"]]),t)
-    return {"comptes_observes":len(cas),"univers_complet_declare":complete,"ca_total":t,"reference_totale":r,"croissance_pct":ratio(sub(t,r),r),"couverture_pct":ratio(total(visits),count) if complete else None,"actifs_pct":ratio(total(active),count) if complete else None,"concentration_top_k_pct":top}
+    details=[]
+    for row,ca,ref in zip(d["comptes"],cas,refs):
+        details.append({"code":row["code"],"ca":ca,"reference":ref,"ecart":sub(ca,ref),
+                        "croissance_pct":ratio(sub(ca,ref),ref),
+                        "contribution_pct":ratio(ca,t) if t is not None and t>0 and all(v>=0 for v in cas) else None,
+                        "visite":row["visite"],"actif":row["actif"]})
+    return {"details_comptes":details,"comptes_observes":len(cas),"univers_complet_declare":complete,"ca_total":t,"reference_totale":r,"croissance_pct":ratio(sub(t,r),r),"couverture_pct":ratio(total(visits),count) if complete else None,"actifs_pct":ratio(total(active),count) if complete else None,"concentration_top_k_pct":top}
 
 def stock(d):
     schema(d,"debut receptions sorties retours ajustement fin disponible jours delai revue securite receptions_utiles engagements")

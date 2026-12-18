@@ -3,7 +3,7 @@ name: reporting-commercial-pharma
 description: 'Produit un reporting commercial officinal et suivi des objectifs : CA net, objectifs, écarts, visites, couverture, commandes, prévision conditionnelle et plan d’action. Ne confond pas commandes, factures et sell-out.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc.1"
   reference: "DP-05"
   langue: "fr"
 ---

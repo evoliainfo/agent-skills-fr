@@ -3,7 +3,7 @@ name: pilotage-sell-in-sell-out
 description: 'Pilote sell-in, sell-out, stocks et disponibilité par produit en officine : rapprochement stock-flux, couverture, réassort conditionnel et évaluation des actions autorisées. Ne conseille ni délivrance ni promotion non conforme.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc.1"
   reference: "DP-04"
   langue: "fr"
 ---

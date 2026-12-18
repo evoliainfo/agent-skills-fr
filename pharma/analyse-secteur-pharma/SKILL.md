@@ -3,7 +3,7 @@ name: analyse-secteur-pharma
 description: 'Analyse un secteur commercial officinal : ventes nettes, portefeuille, couverture, concentration, potentiel documenté, segmentation et plan d’action. Compare les périodes et canaux sans inventer de parts de marché.'
 license: MIT
 metadata:
-  version: "0.1.0-alpha.1"
+  version: "1.0.0-rc.1"
   reference: "DP-03"
   langue: "fr"
 ---

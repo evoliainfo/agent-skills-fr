@@ -40,6 +40,15 @@ class TestPharma(unittest.TestCase):
     def test_sector_unknown_activity(self):
         self.c["comptes"][0]["actif"]=None;self.assertIsNone(m.secteur(self.c)["actifs_pct"])
     def test_top_k(self): self.assertIsNone(m.secteur(dict(self.c,top_k=7))["concentration_top_k_pct"])
+    def test_sector_details(self):
+        r=m.secteur(self.c)["details_comptes"]
+        self.assertEqual(r[0]["contribution_pct"],Decimal(100)/300*100)
+        self.assertIsNone(r[-1]["croissance_pct"])
+    def test_sector_details_negative(self):
+        self.c["comptes"][0]["ca"]=-10
+        self.assertTrue(all(x["contribution_pct"] is None for x in m.secteur(self.c)["details_comptes"]))
+    def test_sector_details_incomplete(self):
+        self.assertTrue(all(x["contribution_pct"] is None for x in m.secteur(dict(self.c,univers_complet=False))["details_comptes"]))
     def test_stock_reconcile(self):
         x=m.stock(self.s);self.assertEqual(x["residu"],0);self.assertEqual(x["statut"],"rapproche")
     def test_stock_speed(self): self.assertEqual(m.stock(self.s)["sorties_par_jour"],Decimal("2.5"))

@@ -1,15 +1,15 @@
 # Collection 03 — Délégués pharmaceutiques
 
-Version alpha, France, développement commercial en officine. Cinq compétences autonomes, distinctes de la visite médicale et du management régional. Les six idées initiales sont regroupées (simulation avec visites, objectifs avec reporting) et sell-in/sell-out dispose d'un module propre. Sources métier : LEEM https://www.leem.org/index.php/referentiels-metiers/deleguee-pharmaceutique ; France Compétences https://www.francecompetences.fr/recherche/rncp/37056/ ; les références réglementaires sont intégrées dans chaque dossier. Aucun contenu clinique ni données de laboratoire ou de patients.
+Préversion RC1 MIT, France, développement commercial en officine. Cinq compétences autonomes, distinctes de la visite médicale et du management régional. Références métier : [LEEM](https://www.leem.org/index.php/referentiels-metiers/deleguee-pharmaceutique), [France Compétences](https://www.francecompetences.fr/recherche/rncp/37056/). Sources réglementaires intégrées aux skills. Aucun contenu clinique, aucune donnée patient ou de laboratoire.
 
-| ID | Compétence | Statut |
+| ID | Compétence | Fonction |
 |---|---|---|
-| DP-01 | Préparation des visites et négociation | Alpha |
-| DP-02 | Gestion des tournées | Alpha |
-| DP-03 | Analyse du secteur | Alpha |
-| DP-04 | Pilotage sell-in et sell-out | Alpha |
-| DP-05 | Reporting commercial et objectifs | Alpha |
+| DP-01 | [Préparation des visites et négociation](preparation-visite-officine/) | Fiche de visite, simulation d'entretien et prix net contractuel |
+| DP-02 | [Gestion des tournées](gestion-tournees-officines/) | Couverture, vérification et optimisation exacte sur matrice statique (1 à 8 occupations) |
+| DP-03 | [Analyse du secteur](analyse-secteur-pharma/) | Portefeuille, contributions, croissance, couverture et potentiel documenté |
+| DP-04 | [Pilotage sell-in et sell-out](pilotage-sell-in-sell-out/) | Rapprochement de stock, couverture et besoin théorique |
+| DP-05 | [Reporting commercial et objectifs](reporting-commercial-pharma/) | Écarts, objectifs, activité et scénario prévisionnel conditionnel |
 
-Les moteurs déterministes sont identiques dans les quatre compétences quantitatives ; les scripts n'accèdent à aucun CRM ni outil de cartographie. Pas de publication stable ni de prétention de validation native ou juridique. Licence MIT pour contenus originaux.
+[Pack et guide](https://github.com/evoliainfo/agent-skills-fr/releases/tag/pharma-v1.0.0-rc1-mit) · [Benchmark documentaire](recette/benchmark-18-12.md) · [Recette RC1](recette/recette-rc1.md)
 
-Recette du 15/12/2026 : 41 tests Python réussis depuis un clone du dépôt, 4 exemples CLI réussis. Voir [recette alpha](recette/recette-alpha-15-12.md). Les 33 cas comportementaux restent à exécuter.
+76 cas Python distincts (208 exécutions sur les copies autonomes), six exemples CLI et deux passes terrain synthétiques. Le moteur partagé est identique dans les quatre skills concernés ; DP-01 et DP-02 disposent en plus de calculateurs propres. Aucun accès CRM, cartographie, commande ou panel de marché. Installation native et déclenchement automatiques non validés, pas d'audit juridique indépendant. Utiliser uniquement des données autorisées ; vérifier toute sortie avant usage professionnel. Licence MIT pour les contenus originaux.

@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -46,6 +46,22 @@ Préversion RC1 MIT : 15 compétences, 89 cas de calcul distincts réussis ; tes
 | RH-15 - Documentation RH | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/rh-v1.0.0-rc1-mit/RH-15_documentation_rh_RC1.zip) |
 
 [Catalogue et méthodes RH](rh/README.md) · [Recette RC1](rh/recette/recette-rc1.md)
+
+## Collection 03 - Délégués pharmaceutiques
+
+**[Pack Pharma complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/Pack_Pharma_RC1.zip)** · **[Guide Pharma (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/Guide_installation_et_utilisation_Pharma.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/pharma-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences de terrain officinal, 76 cas Python distincts exécutés, six exemples CLI et deux passes terrain synthétiques. Installation native et audit juridique indépendant non réalisés. Pas de connexion CRM ou données de patients.
+
+| Compétence | ZIP individuel |
+|---|---|
+| DP-01 - Préparation des visites | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/DP-01_preparation_visite_officine_RC1.zip) |
+| DP-02 - Gestion des tournées | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/DP-02_gestion_tournees_officines_RC1.zip) |
+| DP-03 - Analyse du secteur | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/DP-03_analyse_secteur_pharma_RC1.zip) |
+| DP-04 - Pilotage sell-in/sell-out | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/DP-04_pilotage_sell_in_sell_out_RC1.zip) |
+| DP-05 - Reporting commercial | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/DP-05_reporting_commercial_pharma_RC1.zip) |
+
+[Catalogue Pharma](pharma/README.md) · [Benchmark](pharma/recette/benchmark-18-12.md) · [Recette RC1](pharma/recette/recette-rc1.md)
 
 ## Commencer
 

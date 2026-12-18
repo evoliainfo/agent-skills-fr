@@ -1,0 +1,34 @@
+{
+  "DP-01_preparation_visite_officine_RC1.zip": {
+    "sha256": "4737c6fa2ea161a2298f4c6b23a82c6e8bb23e364d4da3e4ef9d22cfa2320915",
+    "octets": 13164
+  },
+  "DP-02_gestion_tournees_officines_RC1.zip": {
+    "sha256": "c792e9e9cf8171f8111cecf4daeecd82d305fac5884d986a2403b28bce99e1f0",
+    "octets": 19717
+  },
+  "DP-03_analyse_secteur_pharma_RC1.zip": {
+    "sha256": "51f1ec83bc864ca2a328f19af07fe83e83fa202bd61dfb5dd58040db2373369d",
+    "octets": 15389
+  },
+  "DP-04_pilotage_sell_in_sell_out_RC1.zip": {
+    "sha256": "ee0deaa9d84f7e1aa9880642f4fe83f17e23ff213e065e5bcce7c9b417725554",
+    "octets": 16610
+  },
+  "DP-05_reporting_commercial_pharma_RC1.zip": {
+    "sha256": "850bcba06d84a8122855465bdd7ad68121c57aa3d4c9b11da8e5828d48cfbe11",
+    "octets": 15326
+  },
+  "Guide_installation_et_utilisation_Pharma.pdf": {
+    "sha256": "0107a5a545ad9b055cd2499cc4d8903396287a7a208eaa868cb11025fb36050a",
+    "octets": 7474
+  },
+  "Notes_de_publication.md": {
+    "sha256": "fc67fa8930b93f0d6dd34fa1474731a6eba436b85c5207737417cb9a9074e77e",
+    "octets": 1364
+  },
+  "Pack_Pharma_RC1.zip": {
+    "sha256": "4cf0afed7d5fdc97d45599c109c89fa94652e1251e6d5aa00b56d5f9faf2682c",
+    "octets": 79457
+  }
+}
