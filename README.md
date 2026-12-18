@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -62,6 +62,22 @@ Préversion RC1 MIT : cinq compétences de terrain officinal, 76 cas Python dist
 | DP-05 - Reporting commercial | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pharma-v1.0.0-rc1-mit/DP-05_reporting_commercial_pharma_RC1.zip) |
 
 [Catalogue Pharma](pharma/README.md) · [Benchmark](pharma/recette/benchmark-18-12.md) · [Recette RC1](pharma/recette/recette-rc1.md)
+
+## Collection 04 - Direction régionale pharmaceutique
+
+**[Pack complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/Pack_Direction_regionale_RC1.zip)** · **[Cas pratique Business Review (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/Cas_pratique_Business_Review_Direction_regionale.pdf)** · **[Guide (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/Guide_installation_et_utilisation_Direction_regionale.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/direction-regionale-pharma-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences autonomes pour les arbitrages régionaux du circuit officinal français. 80 tests Python distincts, huit exemples CLI et deux passes terrain synthétiques. Pas de validation native, juridique indépendante ou de gains réels démontrés.
+
+| Compétence | Décision | ZIP individuel |
+|---|---|---|
+| DR-01 - Diagnostic régional | Expliquer les écarts et leurs contributions | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/DR-01_diagnostic_performance_regionale_RC1.zip) |
+| DR-02 - Allocation de capacité | Répartir les renforts sous contraintes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/DR-02_allocation_capacite_regionale_RC1.zip) |
+| DR-03 - Coaching terrain | Suivre un comportement observable sans notation | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/DR-03_coaching_terrain_pharma_RC1.zip) |
+| DR-04 - Prévision régionale | Simuler l’atterrissage et mesurer l’erreur | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/DR-04_prevision_regionale_pharma_RC1.zip) |
+| DR-05 - Plan d’action et investissement | Arbitrer le budget sous scénarios | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/direction-regionale-pharma-v1.0.0-rc1-mit/DR-05_plan_action_investissement_pharma_RC1.zip) |
+
+[Catalogue](pharma-regional/README.md) · [Benchmark](pharma-regional/recette/benchmark-18-12.md) · [Recette](pharma-regional/recette/recette-rc1.md) · [Protocole pilote](pharma-regional/recette/protocole-pilote.md)
 
 ## Commencer
 

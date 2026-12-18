@@ -1,0 +1,23 @@
+{
+  "mode": "pont",
+  "autorise": true,
+  "donnees": {
+    "perimetre_stable_unites_homogenes": true,
+    "produits": [
+      {
+        "code": "SKU_A",
+        "q0": 1000,
+        "q1": 1200,
+        "p0": 10,
+        "p1": 11
+      },
+      {
+        "code": "SKU_B",
+        "q0": 1000,
+        "q1": 600,
+        "p0": 20,
+        "p1": 19
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "autorise": true,
+  "mode": "stress",
+  "donnees": {
+    "scenario": {
+      "univers_complet": true,
+      "secteurs": [
+        {
+          "code": "NORD",
+          "realise": 270000,
+          "objectif": 300000,
+          "reste_prudent": 8000,
+          "reste_central": 15000,
+          "reste_haut": 25000
+        },
+        {
+          "code": "SUD",
+          "realise": 230000,
+          "objectif": 250000,
+          "reste_prudent": 5000,
+          "reste_central": 12000,
+          "reste_haut": 22000
+        },
+        {
+          "code": "EST",
+          "realise": 205000,
+          "objectif": 200000,
+          "reste_prudent": -3000,
+          "reste_central": 3000,
+          "reste_haut": 8000
+        },
+        {
+          "code": "OUEST",
+          "realise": 145000,
+          "objectif": 150000,
+          "reste_prudent": 0,
+          "reste_central": 3000,
+          "reste_haut": 6000
+        }
+      ]
+    },
+    "chocs": [
+      {
+        "code": "NORD",
+        "delta_central": -8000
+      }
+    ]
+  }
+}

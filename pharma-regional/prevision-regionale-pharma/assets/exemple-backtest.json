@@ -1,0 +1,31 @@
+{
+  "autorise": true,
+  "mode": "backtest",
+  "donnees": {
+    "snapshots_anterieurs_et_comparables": true,
+    "horizon_jours": 30,
+    "periodes": [
+      {
+        "code": "M1",
+        "horizon_jours": 30,
+        "realise": 100000,
+        "prevision": 105000,
+        "baseline": 95000
+      },
+      {
+        "code": "M2",
+        "horizon_jours": 30,
+        "realise": 120000,
+        "prevision": 130000,
+        "baseline": 100000
+      },
+      {
+        "code": "M3",
+        "horizon_jours": 30,
+        "realise": 80000,
+        "prevision": 78000,
+        "baseline": 120000
+      }
+    ]
+  }
+}

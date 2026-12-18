@@ -1,0 +1,3 @@
+# Cas fictif
+Contexte : négociation de conditions déjà autorisées sur un cosmétique. Le délégué commence par proposer un volume avant d'interroger le stock ; l'interlocuteur répond qu'il doit vérifier la place disponible. Ne pas conclure « mauvais vendeur ». Question ouverte : « À quel moment aurais-tu pu confirmer le besoin ? » Jeu de rôle : demander état de stock et délai, reformuler, puis proposer une option strictement conditionnelle. Le manager soutient par une fiche de préparation ; prochaine simulation dans deux semaines, vérifier que le besoin a été reformulé avant l'offre. Si une demande clinique ou de vigilance surgit, orienter vers le service habilité et ne pas la traiter dans l'exercice.
+

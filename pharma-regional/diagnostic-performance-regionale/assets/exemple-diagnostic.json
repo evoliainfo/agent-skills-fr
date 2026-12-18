@@ -1,0 +1,50 @@
+{
+  "mode": "diagnostic",
+  "autorise": true,
+  "donnees": {
+    "univers_complet": true,
+    "secteurs": [
+      {
+        "code": "NORD",
+        "ca": 270000,
+        "objectif": 300000,
+        "reference": 280000,
+        "comparable_reference": true,
+        "sellout": null,
+        "marche": null,
+        "comparable_marche": false
+      },
+      {
+        "code": "SUD",
+        "ca": 230000,
+        "objectif": 250000,
+        "reference": 220000,
+        "comparable_reference": true,
+        "sellout": null,
+        "marche": null,
+        "comparable_marche": false
+      },
+      {
+        "code": "EST",
+        "ca": 205000,
+        "objectif": 200000,
+        "reference": 190000,
+        "comparable_reference": true,
+        "sellout": null,
+        "marche": null,
+        "comparable_marche": false
+      },
+      {
+        "code": "OUEST",
+        "ca": 145000,
+        "objectif": 150000,
+        "reference": 140000,
+        "comparable_reference": true,
+        "sellout": null,
+        "marche": null,
+        "comparable_marche": false
+      }
+    ],
+    "marche_regional_comparable": false
+  }
+}

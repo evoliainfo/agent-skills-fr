@@ -1,0 +1,38 @@
+{
+  "Cas_pratique_Business_Review_Direction_regionale.pdf": {
+    "sha256": "97d48a3b295ccf59d93c6ee22ea190ef70b4930a4dc4b23405ad595cb728c6f5",
+    "octets": 7698
+  },
+  "DR-01_diagnostic_performance_regionale_RC1.zip": {
+    "sha256": "68ef894027ae69454d3cda933fa0e4f5b8fccba13cc06b8da0c84dae4309bb64",
+    "octets": 11840
+  },
+  "DR-02_allocation_capacite_regionale_RC1.zip": {
+    "sha256": "36376967edb7b5a7008c26bb5eebb11f8ad3bbd2586f6900658ee32195e767ae",
+    "octets": 10714
+  },
+  "DR-03_coaching_terrain_pharma_RC1.zip": {
+    "sha256": "51c8d63954f992e4fd18047f859abf3e2fd8f8dc60c09bc48ae2c65d44d8c48e",
+    "octets": 7710
+  },
+  "DR-04_prevision_regionale_pharma_RC1.zip": {
+    "sha256": "e4c56d0c79cbb3859b7cfe279cea248a62381aa0df8bcb74678cc187c1b10c8f",
+    "octets": 12021
+  },
+  "DR-05_plan_action_investissement_pharma_RC1.zip": {
+    "sha256": "f4d06c092558dd15a9c706ceb65edb44774e310f7af12e0935844e8327643985",
+    "octets": 12040
+  },
+  "Guide_installation_et_utilisation_Direction_regionale.pdf": {
+    "sha256": "def702862de8f5a57e57d33f8f849a2982ffda47b3caf5cf77578d32d50a5a55",
+    "octets": 7371
+  },
+  "Notes_de_publication.md": {
+    "sha256": "9ef561fd4a54137d57d5103a12981b673e041bf7bbfaaa06af463b9660f03d2e",
+    "octets": 2134
+  },
+  "Pack_Direction_regionale_RC1.zip": {
+    "sha256": "1968bd9ccedfe83f4a4d7d5b9210b12b79a54282e69ebe0c02e0f5a018cfe971",
+    "octets": 61194
+  }
+}
