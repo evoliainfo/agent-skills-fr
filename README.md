@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -94,6 +94,22 @@ Préversion RC1 MIT : cinq compétences autonomes de management commercial B2B. 
 | DC-05 - Développement commercial | Arbitrer des initiatives sous contraintes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/DC-05_strategie_developpement_commercial_RC1.zip) |
 
 [Catalogue](commercial/README.md) · [Benchmark](commercial/recette/benchmark-01-01-2027.md) · [Recette](commercial/recette/recette-rc1.md) · [Protocole pilote](commercial/recette/protocole-pilote.md)
+
+## Collection 06 - Achats et approvisionnement
+
+**[Pack complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/Pack_Achats_RC1.zip)** · **[Cas pratique Comité achats (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/Cas_pratique_Comite_Achats.pdf)** · **[Guide (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/Guide_installation_et_utilisation_Achats.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/achats-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences autonomes pour les achats privés B2B. 49 tests de calcul distincts, cinq exemples CLI, benchmark skills.sh et référentiels métier documenté. Pas de validation native, juridique indépendante ou de gains réels démontrés.
+
+| Compétence | Décision | ZIP individuel |
+|---|---|---|
+| AC-01 - Analyse des dépenses | Réconcilier dépenses et couverture contractuelle | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/AC-01_analyse_depenses_achats_RC1.zip) |
+| AC-02 - Comparaison des offres et TCO | Comparer les offres admissibles en coût complet | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/AC-02_comparaison_offres_tco_RC1.zip) |
+| AC-03 - Négociation et économies | Mesurer l’économie nette à volume comparable | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/AC-03_negociation_economies_achats_RC1.zip) |
+| AC-04 - Performance et risque fournisseurs | Identifier écarts et risques de continuité | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/AC-04_pilotage_risque_fournisseurs_RC1.zip) |
+| AC-05 - Planification des approvisionnements | Anticiper rupture et calculer un besoin sous contraintes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/AC-05_planification_approvisionnements_RC1.zip) |
+
+[Catalogue](achats/README.md) · [Benchmark](achats/recette/benchmark-01-01-2027.md) · [Recette](achats/recette/recette-rc1.md) · [Protocole pilote](achats/recette/protocole-pilote.md)
 
 ## Commencer
 

@@ -1,0 +1,39 @@
+{
+  "devise": "EUR",
+  "date_snapshot": "2027-01-01",
+  "articles": [
+    {
+      "code": "SKU1",
+      "stock_disponible": 90,
+      "demande_journaliere": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "receptions": [
+        {
+          "code": "R1",
+          "jour": 6,
+          "quantite": 100,
+          "confirmee": true
+        },
+        {
+          "code": "R2",
+          "jour": 3,
+          "quantite": 50,
+          "confirmee": false
+        }
+      ],
+      "delai_jours": 4,
+      "stock_securite": 30,
+      "minimum_commande": 50,
+      "multiple": 20,
+      "maximum_commande": 200,
+      "cout_unitaire": 12
+    }
+  ]
+}

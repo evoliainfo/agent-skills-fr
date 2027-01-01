@@ -1,0 +1,40 @@
+{
+  "devise": "EUR",
+  "base": "FACTURES_NETTES_HT",
+  "jours": 365,
+  "total_source": 1000000,
+  "lignes": [
+    {
+      "code": "L1",
+      "categorie": "COMPOSANTS",
+      "fournisseur": "F1",
+      "factures": 410000,
+      "avoirs": 10000,
+      "contrat": "oui"
+    },
+    {
+      "code": "L2",
+      "categorie": "MAINTENANCE",
+      "fournisseur": "F2",
+      "factures": 250000,
+      "avoirs": 0,
+      "contrat": "oui"
+    },
+    {
+      "code": "L3",
+      "categorie": "LOGICIELS",
+      "fournisseur": "F3",
+      "factures": 200000,
+      "avoirs": 0,
+      "contrat": "non"
+    },
+    {
+      "code": "L4",
+      "categorie": "LOGISTIQUE",
+      "fournisseur": "F1",
+      "factures": 150000,
+      "avoirs": 0,
+      "contrat": "inconnu"
+    }
+  ]
+}
