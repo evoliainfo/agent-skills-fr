@@ -1,0 +1,38 @@
+{
+  "AC-01_analyse_depenses_achats_RC1.zip": {
+    "sha256": "42c224ff3e490f11990e70d2ae57727a70cbd90889860392594b00464c5c542b",
+    "octets": 8324
+  },
+  "AC-02_comparaison_offres_tco_RC1.zip": {
+    "sha256": "5bcb5aeb79e211b61783fd071d4a7c159ef60283eaa6048ee107925e780b2e59",
+    "octets": 8928
+  },
+  "AC-03_negociation_economies_achats_RC1.zip": {
+    "sha256": "c1aa0ad869858f90960b34c216a42e6e139abf807ce114642fe125ea7d7be503",
+    "octets": 8116
+  },
+  "AC-04_pilotage_risque_fournisseurs_RC1.zip": {
+    "sha256": "179ab4765418bac8903a73a320a9aa5d5908e0887e3336564aaf1c4a3b8eba8e",
+    "octets": 8626
+  },
+  "AC-05_planification_approvisionnements_RC1.zip": {
+    "sha256": "23fa76985432fc09052f6c99bfdced3e898913963e2bc7e5ae0506774d517c02",
+    "octets": 9406
+  },
+  "Cas_pratique_Comite_Achats.pdf": {
+    "sha256": "64967540d426127d7691e329e026dbdc662f486ac400b1e069a412d8dee61d08",
+    "octets": 8322
+  },
+  "Guide_installation_et_utilisation_Achats.pdf": {
+    "sha256": "d0856e9b1733ecde9b5ed07484857b4bdfe319e1b0f5069dac89adbcc0a0b5cd",
+    "octets": 7053
+  },
+  "Notes_de_publication.md": {
+    "sha256": "c65822f87c6e73c0d1362bb965b0dc23c24f49a1eed8179f56e525bdf10f366f",
+    "octets": 704
+  },
+  "Pack_Achats_RC1.zip": {
+    "sha256": "780985b97a0eacf9b06c51b4ed28ac93ab0113f6e79293e64704b0f104302477",
+    "octets": 50455
+  }
+}

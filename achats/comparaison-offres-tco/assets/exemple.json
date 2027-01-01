@@ -1,0 +1,67 @@
+{
+  "devise": "EUR",
+  "horizon_ans": 1,
+  "taux_actualisation": 0,
+  "volumes": [
+    1000
+  ],
+  "offres": [
+    {
+      "code": "A",
+      "conforme": true,
+      "qualifie": true,
+      "cout_initial": 5000,
+      "cout_sortie": 0,
+      "valeur_residuelle": 0,
+      "annees": [
+        {
+          "an": 1,
+          "capacite": 1000,
+          "prix_unitaire": 90,
+          "logistique": 5000,
+          "qualite": 12000,
+          "exploitation": 3000,
+          "taxes_non_recuperables": 0
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "conforme": true,
+      "qualifie": true,
+      "cout_initial": 2000,
+      "cout_sortie": 0,
+      "valeur_residuelle": 0,
+      "annees": [
+        {
+          "an": 1,
+          "capacite": 1000,
+          "prix_unitaire": 96,
+          "logistique": 2000,
+          "qualite": 2000,
+          "exploitation": 2000,
+          "taxes_non_recuperables": 0
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "conforme": false,
+      "qualifie": true,
+      "cout_initial": 0,
+      "cout_sortie": 0,
+      "valeur_residuelle": 0,
+      "annees": [
+        {
+          "an": 1,
+          "capacite": 1000,
+          "prix_unitaire": 70,
+          "logistique": 1000,
+          "qualite": 0,
+          "exploitation": 0,
+          "taxes_non_recuperables": 0
+        }
+      ]
+    }
+  ]
+}

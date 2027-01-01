@@ -1,0 +1,11 @@
+{
+  "devise": "EUR",
+  "comparable": true,
+  "realise_verifie": true,
+  "quantite_reference": 1200,
+  "quantite_actuelle": 1000,
+  "cout_unitaire_reference": 100,
+  "cout_unitaire_actuel": 94,
+  "cout_unitaire_offre_initiale": 110,
+  "cout_transition": 800
+}

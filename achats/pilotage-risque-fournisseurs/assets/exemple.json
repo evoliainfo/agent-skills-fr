@@ -1,0 +1,46 @@
+{
+  "devise": "EUR",
+  "jour_observation": "2027-01-01",
+  "jours_periode": 90,
+  "fournisseurs": [
+    {
+      "code": "F1",
+      "depense": 550000,
+      "critique": true,
+      "qualification": "oui",
+      "alternative_prete": "non",
+      "lignes_dues": 100,
+      "lignes_otif": 88,
+      "unites_inspectees": 4000,
+      "unites_rejetees": 120,
+      "objectif_otif": ".95",
+      "rejets_max": ".02"
+    },
+    {
+      "code": "F2",
+      "depense": 250000,
+      "critique": false,
+      "qualification": "oui",
+      "alternative_prete": "oui",
+      "lignes_dues": 40,
+      "lignes_otif": 39,
+      "unites_inspectees": 800,
+      "unites_rejetees": 8,
+      "objectif_otif": ".95",
+      "rejets_max": ".02"
+    },
+    {
+      "code": "F3",
+      "depense": 200000,
+      "critique": true,
+      "qualification": "inconnu",
+      "alternative_prete": "inconnu",
+      "lignes_dues": 0,
+      "lignes_otif": 0,
+      "unites_inspectees": 0,
+      "unites_rejetees": 0,
+      "objectif_otif": ".95",
+      "rejets_max": ".02"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Collection 06 — Achats et approvisionnement | RC1 MIT
+
+Cinq skills B2B autonomes en français : dépenses, offres et TCO, négociation et économies, performance/risque fournisseurs, approvisionnement. Benchmark skills.sh et référentiels CIPS, Oracle, ASCM documentés. Cinq calculateurs Python standard et cinq exemples CLI, 49 tests de calcul distincts, guide, cas pratique et protocole de mesure. Aucun code tiers exécuté ni connexion ERP. Aucun gain réel démontré, aucun test d'activation natif ou revue juridique/métier indépendante. Hors marchés publics et secteurs réglementés. Licence MIT des créations originales. Décompresser le pack global puis importer les ZIP individuels.

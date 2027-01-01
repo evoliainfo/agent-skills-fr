@@ -1,0 +1,8 @@
+# Planification des approvisionnements — référence
+
+## Méthodes
+Stock net fin de jour t = stock initial + cumul des réceptions confirmées (début de jour) − cumul demande (fin de jour). Si négatif, backlog/non servi, pas stock physique négatif. Alerte rupture si <0, seuil sécurité si < stock_securite, J0 possible. Besoin = max(0, sécurité − min(balances entre jour délai et fin horizon)). Si besoin >0, arrondir au supérieur à multiple × plafond(max(besoin,MOQ)/multiple), respecter maximum ; sinon zéro. Si dépasse maximum, quantité inconnue et statut infaisable, pas de fractionnement automatique. Si demande entièrement nulle et besoin positif : revue manuelle. Coût indicatif = quantité × coût unitaire, null si coût absent. Ce n'est pas EOQ, ni optimisation multi-SKU sous capacité/budget, ni service level statistique ; horizon et prévision doivent être validés. Le délai incertain est traité via stress manuel.
+
+Exemple : stock 90, demande 30/j sur 7 jours, réception confirmée 100 J6, autre 50 J3 non confirmée. Projection 60/30/0/−30/−60/10/−20 ; seuil sécurité 30 entamé J3, première rupture J4, nouvelle réception possible J4. Besoin 90, MOQ 50, multiple 20 donc proposition 100 (1 200 €). Projection avec réception J4 : 60/30/0/70/40/110/80. Avec 60 initial : rupture J3 avant délai, accélération indispensable. Hypothèses non garanties.
+
+Sources : [Oracle point de commande](https://docs.oracle.com/cd/A60725_05/html/comnls/us/inv/roplan.htm), [ASCM dictionnaire](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1#page=170), [Anthropic inventory-planner](https://www.skills.sh/anthropics/knowledge-work-plugins/inventory-planner).
