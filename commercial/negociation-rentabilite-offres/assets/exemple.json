@@ -1,0 +1,10 @@
+{
+  "devise": "EUR",
+  "prix_catalogue": 1000,
+  "quantite": 100,
+  "remise": ".15",
+  "cout_unitaire": 600,
+  "cout_fixe_offre": 5000,
+  "taux_frais_ca": ".02",
+  "taux_marge_min": ".25"
+}

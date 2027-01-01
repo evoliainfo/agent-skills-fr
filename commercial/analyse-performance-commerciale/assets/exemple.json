@@ -1,0 +1,32 @@
+{
+  "devise": "EUR",
+  "jours": 30,
+  "jours_reference": 30,
+  "base": "CA_NET_HT",
+  "segments": [
+    {
+      "code": "SERVICES",
+      "ca": 470000,
+      "objectif": 500000,
+      "ca_reference": 440000,
+      "cout_direct": 282000,
+      "cout_reference": 264000
+    },
+    {
+      "code": "LICENCES",
+      "ca": 210000,
+      "objectif": 180000,
+      "ca_reference": 200000,
+      "cout_direct": 84000,
+      "cout_reference": 80000
+    },
+    {
+      "code": "INTEGRATION",
+      "ca": 120000,
+      "objectif": 170000,
+      "ca_reference": 140000,
+      "cout_direct": 90000,
+      "cout_reference": 98000
+    }
+  ]
+}

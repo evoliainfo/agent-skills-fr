@@ -1,0 +1,59 @@
+{
+  "devise": "EUR",
+  "base": "COMMANDES_NETTES_HT",
+  "date_snapshot": "2027-01-01",
+  "date_fin": "2027-03-31",
+  "objectif": 900000,
+  "acquis": 300000,
+  "jours_inactivite": 30,
+  "historique": [
+    {
+      "etape": "PROPOSITION",
+      "gagne": 240000,
+      "clos": 600000
+    },
+    {
+      "etape": "NEGOCIATION",
+      "gagne": 300000,
+      "clos": 500000
+    }
+  ],
+  "opportunites": [
+    {
+      "code": "A",
+      "etape": "PROPOSITION",
+      "montant": 350000,
+      "cloture": "2027-02-20",
+      "dernier_contact": "2026-12-20",
+      "prochaine_action": "2027-01-10",
+      "qualifie": true
+    },
+    {
+      "code": "B",
+      "etape": "NEGOCIATION",
+      "montant": 300000,
+      "cloture": "2027-03-15",
+      "dernier_contact": "2026-12-23",
+      "prochaine_action": "2027-01-11",
+      "qualifie": true
+    },
+    {
+      "code": "C",
+      "etape": "PROPOSITION",
+      "montant": 440000,
+      "cloture": "2027-03-01",
+      "dernier_contact": "2026-11-15",
+      "prochaine_action": null,
+      "qualifie": true
+    },
+    {
+      "code": "D",
+      "etape": "NEGOCIATION",
+      "montant": 400000,
+      "cloture": "2027-04-04",
+      "dernier_contact": "2026-12-29",
+      "prochaine_action": "2027-01-10",
+      "qualifie": true
+    }
+  ]
+}

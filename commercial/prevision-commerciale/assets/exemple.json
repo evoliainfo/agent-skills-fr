@@ -1,0 +1,44 @@
+{
+  "mode": "scenario",
+  "devise": "EUR",
+  "base": "COMMANDES_NETTES_HT",
+  "date_snapshot": "2027-01-01",
+  "date_fin": "2027-03-31",
+  "objectif": 900000,
+  "acquis": 300000,
+  "opportunites": [
+    {
+      "code": "A",
+      "montant": 350000,
+      "cloture": "2027-02-20",
+      "bas": ".20",
+      "central": ".40",
+      "haut": ".60"
+    },
+    {
+      "code": "B",
+      "montant": 300000,
+      "cloture": "2027-03-15",
+      "bas": ".40",
+      "central": ".60",
+      "haut": ".80"
+    },
+    {
+      "code": "C",
+      "montant": 440000,
+      "cloture": "2027-03-01",
+      "bas": 0,
+      "central": ".10",
+      "haut": ".20"
+    },
+    {
+      "code": "D",
+      "montant": 400000,
+      "cloture": "2027-04-04",
+      "bas": ".8",
+      "central": ".9",
+      "haut": 1
+    }
+  ],
+  "retard_central": "B"
+}

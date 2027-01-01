@@ -1,0 +1,38 @@
+{
+  "Cas_pratique_Business_Review_Direction_commerciale.pdf": {
+    "sha256": "313f1f37ed79035443eec664ad87b99176b655f81bb103696c9faff399217041",
+    "octets": 7056
+  },
+  "DC-01_analyse_performance_commerciale_RC1.zip": {
+    "sha256": "1e83841dedc887d190014c831d162194daa5aff52db6dc27179c678acd61667a",
+    "octets": 8205
+  },
+  "DC-02_pilotage_pipeline_commercial_RC1.zip": {
+    "sha256": "31c8c1291d2b51bbdfcc3a872607e02f25defb43e70beb40d146ae13e2564880",
+    "octets": 8988
+  },
+  "DC-03_prevision_commerciale_RC1.zip": {
+    "sha256": "a66a4bd1269eaf069e9e38067e6f42a932a29e3506868a6972bfbbebab7b0bb0",
+    "octets": 8975
+  },
+  "DC-04_negociation_rentabilite_offres_RC1.zip": {
+    "sha256": "b7308072577784b65ab50619505f85a799111ff8f90602af7b3c8f97ff88d228",
+    "octets": 8383
+  },
+  "DC-05_strategie_developpement_commercial_RC1.zip": {
+    "sha256": "7cc8bd20d544349277a9277d181c9fdce7f68ec209bc1849dafeb498fadcfd28",
+    "octets": 8671
+  },
+  "Guide_installation_et_utilisation_Direction_commerciale.pdf": {
+    "sha256": "9562236a4f7d74f4aab73543416617c01d3b241797588a1afd81da35c33e8906",
+    "octets": 7044
+  },
+  "Notes_de_publication.md": {
+    "sha256": "fdbb757fb15e486998b2ddc763aad4b6db16dc8390c4c6489b2f6a667774cdc1",
+    "octets": 856
+  },
+  "Pack_Direction_commerciale_RC1.zip": {
+    "sha256": "3bf3fc1c4392076e912d6d394feff2cc78abd74c978b9454ef00b2f602da1ef0",
+    "octets": 49070
+  }
+}

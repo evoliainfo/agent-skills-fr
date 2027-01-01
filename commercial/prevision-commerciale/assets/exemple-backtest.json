@@ -1,0 +1,29 @@
+{
+  "mode": "backtest",
+  "devise": "EUR",
+  "base": "COMMANDES_NETTES_HT",
+  "horizon_jours": 30,
+  "periodes": [
+    {
+      "code": "P1",
+      "horizon_jours": 30,
+      "prevision": 110000,
+      "baseline": 80000,
+      "reel": 100000
+    },
+    {
+      "code": "P2",
+      "horizon_jours": 30,
+      "prevision": 85000,
+      "baseline": 80000,
+      "reel": 100000
+    },
+    {
+      "code": "P3",
+      "horizon_jours": 30,
+      "prevision": 90000,
+      "baseline": 80000,
+      "reel": 100000
+    }
+  ]
+}

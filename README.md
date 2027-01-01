@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -79,6 +79,22 @@ Préversion RC1 MIT : cinq compétences autonomes pour les arbitrages régionaux
 
 [Catalogue](pharma-regional/README.md) · [Benchmark](pharma-regional/recette/benchmark-18-12.md) · [Recette](pharma-regional/recette/recette-rc1.md) · [Protocole pilote](pharma-regional/recette/protocole-pilote.md)
 
+## Collection 05 - Direction commerciale
+
+**[Pack complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/Pack_Direction_commerciale_RC1.zip)** · **[Cas pratique Business Review (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/Cas_pratique_Business_Review_Direction_commerciale.pdf)** · **[Guide (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/Guide_installation_et_utilisation_Direction_commerciale.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/commercial-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences autonomes de management commercial B2B. 49 tests de calcul distincts, six exemples CLI, benchmark skills.sh et référentiels métier documenté. Pas de validation native, juridique indépendante ou de gains réels démontrés.
+
+| Compétence | Décision | ZIP individuel |
+|---|---|---|
+| DC-01 - Analyse de performance | Réconcilier écarts, croissance et marge directe | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/DC-01_analyse_performance_commerciale_RC1.zip) |
+| DC-02 - Pilotage du pipeline | Distinguer couverture nominale et crédible | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/DC-02_pilotage_pipeline_commercial_RC1.zip) |
+| DC-03 - Prévision commerciale | Scénarios et backtest à horizon constant | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/DC-03_prevision_commerciale_RC1.zip) |
+| DC-04 - Négociation et offres | Calculer plancher, remise et volume compensateur | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/DC-04_negociation_rentabilite_offres_RC1.zip) |
+| DC-05 - Développement commercial | Arbitrer des initiatives sous contraintes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/commercial-v1.0.0-rc1-mit/DC-05_strategie_developpement_commercial_RC1.zip) |
+
+[Catalogue](commercial/README.md) · [Benchmark](commercial/recette/benchmark-01-01-2027.md) · [Recette](commercial/recette/recette-rc1.md) · [Protocole pilote](commercial/recette/protocole-pilote.md)
+
 ## Commencer
 
 1. Téléchargez le pack complet ou le Skill de votre choix.
@@ -91,6 +107,8 @@ Dans Claude, l'installation d'un skill personnalisé utilise un ZIP individuel. 
 ## Comment sont construits les skills ?
 
 Chaque dossier sous [finance/](finance/) contient ses instructions SKILL.md, ses références métier, un calculateur Python et la licence MIT. Les scripts travaillent sur des données normalisées par l'assistant ; ils n'importent pas directement un ERP ou une liasse fiscale. L'exécution dépend des capacités de l'environnement.
+
+[Standard de recherche et de création des nouvelles collections](methodologie/benchmark-skills.md) — benchmark skills.sh, références métier, droits et vérifications.
 
 ## Versions et contributions
 

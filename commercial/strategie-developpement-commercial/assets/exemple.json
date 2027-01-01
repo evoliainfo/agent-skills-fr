@@ -1,0 +1,59 @@
+{
+  "devise": "EUR",
+  "budget": 20000,
+  "reserve": 4000,
+  "heures": 100,
+  "minimum_prudent": 0,
+  "initiatives": [
+    {
+      "code": "A",
+      "compte": "CLIENT1",
+      "autorise": true,
+      "cout": 8000,
+      "heures": 50,
+      "bas": 10000,
+      "central": 22000,
+      "haut": 30000
+    },
+    {
+      "code": "B",
+      "compte": "CLIENT2",
+      "autorise": true,
+      "cout": 7000,
+      "heures": 40,
+      "bas": 6000,
+      "central": 17000,
+      "haut": 24000
+    },
+    {
+      "code": "C",
+      "compte": "CLIENT1",
+      "autorise": true,
+      "cout": 5000,
+      "heures": 30,
+      "bas": 7000,
+      "central": 19000,
+      "haut": 23000
+    },
+    {
+      "code": "D",
+      "compte": "PROSPECT3",
+      "autorise": true,
+      "cout": 4000,
+      "heures": 35,
+      "bas": 3500,
+      "central": 11000,
+      "haut": 18000
+    },
+    {
+      "code": "E",
+      "compte": "CLIENT4",
+      "autorise": false,
+      "cout": 1000,
+      "heures": 5,
+      "bas": 20000,
+      "central": 30000,
+      "haut": 40000
+    }
+  ]
+}
