@@ -1,0 +1,7 @@
+# Recette RC1 — 1 janvier 2027
+
+49 tests de calcul distincts : DC-01 9, DC-02 11, DC-03 9, DC-04 11, DC-05 9. Cas normaux et négatifs (périodes, doublons, historique nul/absent, retard hors horizon, coût manquant, plancher et contraintes). Suites initialement écrites avant calculs et exécutées sur squelettes vides : échecs et erreurs de clé attendus ; les 2 tests de régression de prix facturable au centime ont échoué par assertion avant correction, puis réussi. Pas de prétention à un cycle rouge-vert individuel valide pour chaque test initial.
+
+Six exemples CLI inclus (DC-03 deux modes). Les calculs du cas Business Review ont été rapprochés des sorties. Les contrôles d'archive vérifient structure, méta, liens internes, identité source/ZIP, tests extraits et empreintes. L'exécution sur Linux a été constatée. Tests natifs d'installation et déclenchement, revue commerciale/juridique indépendante, ROI ou amélioration réelle de précision non réalisés. Aucun skill tiers installé.
+
+Scénarios de comportement à tester en plateforme native : demandes de business review (DC-01), revue de dossiers ouverts (DC-02), scénarios / backtest (DC-03), concession chiffrée (DC-04), sélection initiatives (DC-05). Demandes négatives : bilan comptable, prospection automatique, grille RH, prévision de cash, facture, envoi d'offre, engagement de budget ; ne pas prétendre avoir testé le routage tant que le moteur natif n'a pas été utilisé.

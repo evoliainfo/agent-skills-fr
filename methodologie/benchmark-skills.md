@@ -1,0 +1,10 @@
+# Standard de recherche et de création des collections Agent Skills FR
+
+Adopté pour les nouveaux lots à partir du 1 janvier 2027. Le catalogue est construit autour de décisions métier, pas du nombre de skills.
+
+1. Identifier les décisions récurrentes, les données utilisées, erreurs à empêcher et livrables qui aident effectivement le métier. Vérifier l'existant du dépôt et les chevauchements.
+2. Rechercher sur [skills.sh](https://skills.sh/) en français et anglais, par métier et tâche (résultats populaires et spécialisés), puis ouvrir les sources originales et les références professionnelles. Noter date, identifiant du skill, mainteneur, lien, périmètre, méthode, version si vérifiée, licence, dépendances, accès, scripts et audits signalés.
+3. Séparer observation de la méthode, réutilisation autorisée et installation. Vérifier licence et attribution avant réutilisation. En absence de permission vérifiée, ne reprendre ni texte ni code. Ne pas exécuter d'installateur, hook, script tiers ou accès externe sur ce seul mandat. Un audit positif ou un nombre d'installations n'est pas une preuve de qualité ou de sécurité.
+4. Décider pour chaque idée : retenir une pratique générale, adapter sous licence avec attribution explicite, écarter, ou documenter une lacune. Construire indépendamment en français et éviter les dépendances artificielles. Privilégier des scripts déterministes pour les calculs qui changent une décision ; ne pas coder une notation subjective.
+5. Formaliser les exemples réalistes, cas négatifs, limites, sources, tests structurels, calculs et tests d'archive. Comparer à l'approche habituelle avec des données autorisées et un protocole avant/après ; distinguer simulation, essai en conditions réelles et test natif d'activation.
+6. Publier en préversion seulement si les contrôles réellement exécutés sont réussis, avec guide, cas pratique, archives individuelles, pack complet, empreintes et statut exact des tests. La publication stable suppose des tests natifs et retour métier. Ne jamais annoncer de performance ou supériorité non mesurée.
