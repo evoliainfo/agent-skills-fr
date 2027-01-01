@@ -1,0 +1,4 @@
+*.zip -text
+*.pdf -text
+empreintes.json -text
+Notes_de_publication.md -text

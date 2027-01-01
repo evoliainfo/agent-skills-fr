@@ -1,0 +1,93 @@
+{
+  "devise": "EUR",
+  "horizon": "T1_2027",
+  "base": "valeur_nette_incrementale_meme_horizon",
+  "benefices_non_redondants": true,
+  "budget_max": 100000,
+  "capacites": {
+    "DEV_S1": 100,
+    "QA_S1": 40
+  },
+  "projets": [
+    {
+      "code": "P0",
+      "obligatoire": true,
+      "admissible": true,
+      "cout": 20000,
+      "benefice": 30000,
+      "charge": {
+        "DEV_S1": 20,
+        "QA_S1": 10
+      },
+      "dependances": []
+    },
+    {
+      "code": "A",
+      "obligatoire": false,
+      "admissible": true,
+      "cout": 70000,
+      "benefice": 140000,
+      "charge": {
+        "DEV_S1": 90,
+        "QA_S1": 20
+      },
+      "dependances": []
+    },
+    {
+      "code": "B",
+      "obligatoire": false,
+      "admissible": true,
+      "cout": 45000,
+      "benefice": 85000,
+      "charge": {
+        "DEV_S1": 60,
+        "QA_S1": 20
+      },
+      "dependances": []
+    },
+    {
+      "code": "C",
+      "obligatoire": false,
+      "admissible": true,
+      "cout": 25000,
+      "benefice": 50000,
+      "charge": {
+        "DEV_S1": 20,
+        "QA_S1": 10
+      },
+      "dependances": [
+        "B"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "code": "S0",
+      "projets": [
+        "P0"
+      ]
+    },
+    {
+      "code": "S1",
+      "projets": [
+        "P0",
+        "A"
+      ]
+    },
+    {
+      "code": "S2",
+      "projets": [
+        "P0",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "code": "S3",
+      "projets": [
+        "P0",
+        "C"
+      ]
+    }
+  ]
+}

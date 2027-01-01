@@ -1,0 +1,3 @@
+# Collection 07 — Gestion de projet et PMO | RC1 MIT
+
+Cinq skills B2B autonomes en français : chemin critique, valeur acquise, risques/incidents, gouvernance des changements et jalons, arbitrage du portefeuille. Benchmark skills.sh et référentiels PMI, GAO, GovS 002 et Orange Book documentés. Cinq calculateurs Python standard, 65 tests distincts, cinq exemples CLI, guide, cas pratique et protocole de mesure. Aucun code tiers exécuté ; aucun accès PPM ni décision automatique. Planning déterministe non nivelé, comparaison des scénarios soumis seulement. Aucun gain réel démontré, pas de test d'activation natif ni revue PMO/finance indépendante. Licence MIT des créations originales. Décompresser le pack global puis importer les ZIP individuels.

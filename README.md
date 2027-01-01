@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement · 07 : Gestion de projet et PMO
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -110,6 +110,22 @@ Préversion RC1 MIT : cinq compétences autonomes pour les achats privés B2B. 4
 | AC-05 - Planification des approvisionnements | Anticiper rupture et calculer un besoin sous contraintes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/achats-v1.0.0-rc1-mit/AC-05_planification_approvisionnements_RC1.zip) |
 
 [Catalogue](achats/README.md) · [Benchmark](achats/recette/benchmark-01-01-2027.md) · [Recette](achats/recette/recette-rc1.md) · [Protocole pilote](achats/recette/protocole-pilote.md)
+
+## Collection 07 - Gestion de projet et PMO
+
+**[Pack complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/Pack_PMO_RC1.zip)** · **[Cas pratique COPIL (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/Cas_pratique_COPIL_PMO.pdf)** · **[Guide (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/Guide_installation_et_utilisation_PMO.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/pmo-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences autonomes pour le pilotage des projets et portefeuilles. 65 tests de calcul distincts, cinq exemples CLI, benchmark skills.sh et référentiels métier documenté. Pas de validation native, revue indépendante ou de gains réels démontrés.
+
+| Compétence | Décision | ZIP individuel |
+|---|---|---|
+| GP-01 - Planification et chemin critique | Recalculer dates, marges et effet des retards | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/GP-01_planification_chemin_critique_RC1.zip) |
+| GP-02 - Pilotage des coûts et valeur acquise | Réconcilier coûts et avancement, prévoir EAC | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/GP-02_pilotage_couts_valeur_acquise_RC1.zip) |
+| GP-03 - Gestion des risques et incidents | Distinguer risque résiduel, incident et actions | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/GP-03_gestion_risques_projet_RC1.zip) |
+| GP-04 - Gouvernance, changements et jalons | Bloquer un jalon sans preuve et séparer changements | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/GP-04_gouvernance_changements_jalons_RC1.zip) |
+| GP-05 - Arbitrage du portefeuille et capacité | Comparer scénarios à budget et capacité finis | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/GP-05_arbitrage_portefeuille_pmo_RC1.zip) |
+
+[Catalogue](pmo/README.md) · [Benchmark](pmo/recette/benchmark-01-01-2027.md) · [Recette](pmo/recette/recette-rc1.md) · [Protocole pilote](pmo/recette/protocole-pilote.md)
 
 ## Commencer
 

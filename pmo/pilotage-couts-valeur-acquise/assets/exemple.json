@@ -1,0 +1,27 @@
+{
+  "devise": "EUR",
+  "version_reference": "V1",
+  "date_statut": "2027-01-01",
+  "base": "couts_encourus_meme_perimetre",
+  "controle_ac": 100000,
+  "lots": [
+    {
+      "code": "L1",
+      "bac": 120000,
+      "pv": 80000,
+      "ev": 60000,
+      "ac": 65000,
+      "etc": 75000,
+      "ev_justifie": true
+    },
+    {
+      "code": "L2",
+      "bac": 80000,
+      "pv": 40000,
+      "ev": 30000,
+      "ac": 35000,
+      "etc": 50000,
+      "ev_justifie": true
+    }
+  ]
+}

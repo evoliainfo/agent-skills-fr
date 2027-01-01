@@ -1,0 +1,43 @@
+{
+  "devise": "EUR",
+  "date_statut": "2027-01-01",
+  "impacts_non_redondants": true,
+  "risques": [
+    {
+      "code": "R1",
+      "etat": "risque",
+      "responsable": "TECH",
+      "echeance": "2026-12-30",
+      "probabilite": 0.4,
+      "impact": 50000,
+      "probabilite_residuelle": 0.2,
+      "impact_residuel": 30000,
+      "mesure_verifiee": true,
+      "preuve": "TEST1"
+    },
+    {
+      "code": "R2",
+      "etat": "risque",
+      "responsable": null,
+      "echeance": null,
+      "probabilite": null,
+      "impact": 20000,
+      "probabilite_residuelle": null,
+      "impact_residuel": null,
+      "mesure_verifiee": false,
+      "preuve": null
+    },
+    {
+      "code": "I1",
+      "etat": "incident",
+      "responsable": "OPS",
+      "echeance": "2027-01-03",
+      "probabilite": null,
+      "impact": 15000,
+      "probabilite_residuelle": null,
+      "impact_residuel": null,
+      "mesure_verifiee": false,
+      "preuve": null
+    }
+  ]
+}

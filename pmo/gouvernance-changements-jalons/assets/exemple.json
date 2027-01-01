@@ -1,0 +1,46 @@
+{
+  "devise": "EUR",
+  "date_statut": "2027-01-01",
+  "version_reference": "V1",
+  "budget_reference": 200000,
+  "jour_prevision": 16,
+  "jour_cible": 15,
+  "changements_non_redondants": true,
+  "criteres": [
+    {
+      "code": "RECETTE",
+      "obligatoire": true,
+      "etat": "echec",
+      "preuve": "PV1",
+      "date_preuve": "2026-12-31"
+    },
+    {
+      "code": "SECURITE",
+      "obligatoire": true,
+      "etat": "inconnu",
+      "preuve": null,
+      "date_preuve": null
+    },
+    {
+      "code": "FORMATION",
+      "obligatoire": false,
+      "etat": "ok",
+      "preuve": "PV2",
+      "date_preuve": "2026-12-30"
+    }
+  ],
+  "changements": [
+    {
+      "code": "CH1",
+      "etat": "approuve",
+      "delta_budget": 8000,
+      "preuve_approbation": "COPIL1"
+    },
+    {
+      "code": "CH2",
+      "etat": "propose",
+      "delta_budget": 15000,
+      "preuve_approbation": null
+    }
+  ]
+}
