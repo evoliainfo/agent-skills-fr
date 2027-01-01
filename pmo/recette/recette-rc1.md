@@ -1,0 +1,5 @@
+# Recette RC1 — 1 janvier 2027
+
+65 tests distincts (GP-01 13, GP-02 14, GP-03 13, GP-04 12, GP-05 13). Les 64 tests initiaux ont été écrits avant implémentation ; après renforcement de deux assertions qui auraient accepté un dictionnaire vide, les 64 échouent par assertion sur squelettes, puis passent sur implémentation. Régression supplémentaire : impacts non redondants faux → ne pas publier de sous-total incident potentiellement redondant ; échec observé, correction puis réussite. Cas positifs, données manquantes, dénominateurs nuls, cycle, preuve absente, surcharges, dépendances manquantes, changements non redondants et ex aequo.
+
+Cinq exemples CLI exécutés sur cas fictifs. Contrôles de frontmatter, références internes, identité source/ZIP, tests extraits et empreintes. Pas de validation native d'installation/déclenchement, ni revue indépendante PMO/finance, ni mesure réelle de valeur. Aucun scénario test ne prouve la supériorité à d'autres skills. Aucun plan resource-leveling, ERP/PPM, automatisation externe ou décision automatique.

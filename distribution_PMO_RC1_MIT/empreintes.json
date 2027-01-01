@@ -1,0 +1,38 @@
+{
+  "Cas_pratique_COPIL_PMO.pdf": {
+    "sha256": "499d21b25eac8aa4b988df8382d0a16793c261cab24750f0e00b09c3e6b3df96",
+    "octets": 9454
+  },
+  "GP-01_planification_chemin_critique_RC1.zip": {
+    "sha256": "010d8563c4dd5b62a9f1d2d087bca0ae432f64d5d2766d2a210250b59296ea44",
+    "octets": 9299
+  },
+  "GP-02_pilotage_couts_valeur_acquise_RC1.zip": {
+    "sha256": "6d08bd6b26bfc12d91d8cd1252dd4442ec2640d287760ac3858e600dd75312c1",
+    "octets": 9453
+  },
+  "GP-03_gestion_risques_projet_RC1.zip": {
+    "sha256": "9409e2ea0f2fef302452e82d77564cfac86f3a0e6e15754e4809e8765c76ba7f",
+    "octets": 9352
+  },
+  "GP-04_gouvernance_changements_jalons_RC1.zip": {
+    "sha256": "02dc16faeb1a0beb1a0706052ada23a3ca5c8315b6f5d2a5567763e7474ff08e",
+    "octets": 9587
+  },
+  "GP-05_arbitrage_portefeuille_pmo_RC1.zip": {
+    "sha256": "74471834dcad8fb2121dcda02fe920341196b1aae5831a8ccd81e81c449d0dbc",
+    "octets": 10246
+  },
+  "Guide_installation_et_utilisation_PMO.pdf": {
+    "sha256": "73529098e79fbd87ed21f6fcddfb5d5102e7b3d63010c6915929a780815b5343",
+    "octets": 7003
+  },
+  "Notes_de_publication.md": {
+    "sha256": "27617f619bea569d15461138832ae0e425da29271f34b45752fe80c0691a8df3",
+    "octets": 770
+  },
+  "Pack_PMO_RC1.zip": {
+    "sha256": "3175c39cc40d22e4ec706e4852b618696a457502c07f875babec43179850fd31",
+    "octets": 55837
+  }
+}

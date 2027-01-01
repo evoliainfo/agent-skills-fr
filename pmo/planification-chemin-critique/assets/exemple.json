@@ -1,0 +1,42 @@
+{
+  "unite": "jours_ouvres",
+  "jour_statut": 5,
+  "jour_cible": 15,
+  "taches": [
+    {
+      "code": "A",
+      "duree_reference": 4,
+      "reste": 0,
+      "etat": "termine",
+      "predecesseurs": []
+    },
+    {
+      "code": "B",
+      "duree_reference": 8,
+      "reste": 8,
+      "etat": "en_cours",
+      "predecesseurs": [
+        "A"
+      ]
+    },
+    {
+      "code": "C",
+      "duree_reference": 5,
+      "reste": 2,
+      "etat": "en_cours",
+      "predecesseurs": [
+        "A"
+      ]
+    },
+    {
+      "code": "D",
+      "duree_reference": 3,
+      "reste": 3,
+      "etat": "a_faire",
+      "predecesseurs": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}
