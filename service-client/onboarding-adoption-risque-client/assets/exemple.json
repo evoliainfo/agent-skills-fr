@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-02",
+  "fraicheur_max_jours": 14,
+  "horizon_renouvellement_jours": 30,
+  "heures_disponibles": 5,
+  "comptes": [
+    {
+      "code": "A",
+      "renouvellement": "2027-01-20",
+      "revue": "2026-12-28",
+      "mrr": 5000,
+      "heures_action": 4,
+      "jalons": [
+        {
+          "code": "VALUE",
+          "echeance": "2026-12-20",
+          "realise": null,
+          "critique": true,
+          "preuve": false
+        },
+        {
+          "code": "TRAIN",
+          "echeance": "2027-01-20",
+          "realise": "2026-12-25",
+          "critique": false,
+          "preuve": true
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "renouvellement": "2027-03-01",
+      "revue": "2026-12-25",
+      "mrr": 2000,
+      "heures_action": 2,
+      "jalons": [
+        {
+          "code": "VALUE",
+          "echeance": "2026-12-28",
+          "realise": null,
+          "critique": false,
+          "preuve": false
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "renouvellement": "2027-01-15",
+      "revue": "2026-11-01",
+      "mrr": 8000,
+      "heures_action": 1,
+      "jalons": [
+        {
+          "code": "VALUE",
+          "echeance": "2026-12-20",
+          "realise": "2026-12-19",
+          "critique": true,
+          "preuve": true
+        }
+      ]
+    }
+  ]
+}

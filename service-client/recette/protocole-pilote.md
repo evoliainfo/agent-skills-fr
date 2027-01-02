@@ -1,0 +1,7 @@
+# Protocole pilote (à exécuter avec autorisations)
+
+Comparer d'abord méthode habituelle et skills sur cinq jeux autorisés anonymisés, à données et définitions gelées, ordre de passage alterné, mêmes évaluateurs métier. Préparer corrigé sans assistant (export contrôlé et calcul manuel). Mesurer minutes actives, écarts de calcul, réconciliation, décisions réellement utiles/validées, exceptions et erreurs critiques (faux SLA, données personnelles, action non autorisée, NPS sans base, MRR non réconcilié, compte à risque masqué). Arrêt immédiat si erreur critique ; expliquer et corriger avant tout pilote live.
+
+Tester chaque compétence sur son cas nominal et au moins un cas absent/incohérent (horloge inconnue ou retard ouvert, flux non réconcilié, très faible réponse, écart de MRR, jalon sans preuve). Mesurer les temps sans en déduire une économie de cash. Un responsable support, CS, finance et qualité valide définition, preuves, calcul et action, selon cas. Test natif séparé dans environnement autorisé (ZIP individuel, déclenchement positif/négatif, CLI si disponible, fichiers autorisés, garde-fous).
+
+Après accord humain seulement, proposer un pilote de 4 semaines sur périmètre témoin comparable, baseline gelée ; SLA en souffrance et respect, backlog, réouvertures matures, coût complet/épisode, taux de réponse et satisfaction, adoption vérifiée, GRR/NRR après horizon suffisant. Définir seuils de qualité et arrêt avant pilote ; pas de causalité sans plan d'évaluation valide. Aucun contact, collecte ou mutation dans ce pack. Les gains sont à mesurer.

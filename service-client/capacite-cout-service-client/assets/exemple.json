@@ -1,0 +1,26 @@
+{
+  "base": "tickets_flux_semaine",
+  "devise": "EUR",
+  "ouverture": 200,
+  "nouveaux": 500,
+  "reouverts": 50,
+  "entrees_transfert": 20,
+  "sorties_transfert": 10,
+  "resolutions": 600,
+  "cloture_controle": 160,
+  "cout_complet": 12000,
+  "reouvertures_cohorte": 40,
+  "resolutions_cohorte_mature": 500,
+  "prevision": {
+    "nouveaux": 550,
+    "reouverts": 50,
+    "entrees_transfert": 0,
+    "sorties_transfert": 0,
+    "objectif_backlog": 100,
+    "heures_payees": 300,
+    "taux_productif": "0.8",
+    "minutes_par_resolution": 24,
+    "cout_heure": 40,
+    "heures_additionnelles_max": 80
+  }
+}

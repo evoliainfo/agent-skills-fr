@@ -1,0 +1,9 @@
+## Jalons et capacité
+
+Références [Gainsight, customer health](https://www.gainsight.com/blog/customer-health-scores/), [distinction health/churn score](https://support.gainsight.com/docs/renewal-center-faqs). Pas de taux de churn déduit sans calibration.
+
+Entrées : date d'observation ISO, seuil de fraîcheur et horizon de renouvellement en jours (choix métier), capacité en heures ; comptes uniques avec renouvellement et revue date ou null, MRR descriptif ou null, effort d'action positif ou null. Jalons uniques : échéance, réalisé date ou null, critique booléen, preuve booléen. La preuve signifie qu'un responsable autorisé a validé le critère, pas simplement qu'une case a été cochée ; source conservée hors JSON. Dates réalisées/revue futures interdites ; preuve sans réalisation refusée. Jalon prouvé si date + preuve ; non prouvé et échéance avant date d'observation = retard (jour même pas encore retard). Retard historique d'un jalon prouvé est conservé. Un jalon futur non terminé est normal.
+
+Statut prioritaire : critique si critique non prouvé en retard, retard si autre retard, à vérifier si revue trop ancienne/absente ou terme inconnu, renouvellement si terme <= horizon (y compris échu), suivi sinon. Si retard et données anciennes coexistent, montrer les deux, vérifier avant décision. File de revue selon cet ordre (puis terme le plus proche puis code ; terme inconnu en fin de classe). Pas d'action automatique pour suivi. Allocation gloutonne séquentielle : si effort connu tient dans reste, proposer, sinon liste non couverte et poursuivre vers actions suivantes qui tiennent ; pas optimum global, pas mise en œuvre. MRR n'est pas pondéré. Coûts financiers et risque réel à vérifier hors modèle.
+
+Exemple : A jalon critique manquant, 4h ; B retard, 2h ; C données anciennes et terme proche, 1h. Capacité 5h : A puis C, B non couvert (2h à instruire, pas à ignorer). Une ancienne preuve de C ne suffit pas pour conclure bonne santé.

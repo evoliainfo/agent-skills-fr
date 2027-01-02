@@ -1,0 +1,75 @@
+{
+  "base": "enquete_cohorte_unique",
+  "segments": [
+    {
+      "code": "A",
+      "invites_nps": 1000,
+      "notes_nps": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "invites_csat": 200,
+      "notes_csat": [
+        10,
+        10,
+        20,
+        30,
+        30
+      ],
+      "feedback_codes": 60,
+      "themes": [
+        {
+          "code": "DELAI",
+          "nombre": 30
+        },
+        {
+          "code": "FACTURE",
+          "nombre": 20
+        }
+      ],
+      "sans_theme": 10
+    },
+    {
+      "code": "B",
+      "invites_nps": 100,
+      "notes_nps": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        80
+      ],
+      "invites_csat": 20,
+      "notes_csat": [
+        2,
+        0,
+        0,
+        8,
+        10
+      ],
+      "feedback_codes": 10,
+      "themes": [
+        {
+          "code": "DELAI",
+          "nombre": 5
+        }
+      ],
+      "sans_theme": 5
+    }
+  ]
+}

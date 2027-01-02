@@ -1,0 +1,9 @@
+## Réconciliation et capacité
+
+Référence métier : [Zendesk, métriques support](https://support.zendesk.com/hc/en-us/articles/4408832234394-Analyzing-the-metrics-that-matter-to-improve-customer-support). Les formules de capacité sont un bilan déterministe et non un modèle de files d'attente.
+
+Entrée base `tickets_flux_semaine` : ouverture + nouveaux + reouverts + entrees_transfert - sorties_transfert - resolutions = clôture_calculee. Contrôle indépendant clôture obligatoire ; si écart, bloquer ratios et scénario. Comptages non négatifs entiers. Réouvertures comptées en épisodes dans flux ; pour taux, nombre de résolutions distinctes de la cohorte mature réouvertes au moins une fois / résolutions cohorte mature (0 si aucune réouverture, null si cohorte vide). Coût complet en devise locale / résolutions de la semaine (null si zéro).
+
+Prévision : ouvertures = clôture réconciliée ; D = backlog + nouvelles entrées + réouvertures + transferts entrants - sortants. Capacité théorique = plancher(heures_payees × taux_productif × 60 / minutes_par_resolution). Backlog fin prévu = max(0,D-capacité) ; résolutions requises = max(0,D-objectif). Heures additionnelles = max(0, requis × durée / (60 × productivité) - heures_payees). Coût = heures additionnelles × coût marginal par heure payée ; faisable si <= plafond d'heures autorisable. Coût exclut tout investissement ponctuel non fourni ; ajouter séparément. Hypothèses : même mix, productivité constante, tout travail accessible, transferts possibles ; pas de garantie horaire, pas de calcul WFM/Erlang, pauses ou contraintes sociales non vérifiées.
+
+Exemple : 200 +500+50+20-10-600 =160 tickets. Coût 12 000/600=20 €/résolution ; réouverture 40/500=8 %. Semaine prévue, 760 à traiter, 600 de capacité, backlog 160 ; objectif 100 =660 résolutions ; 30 h payées additionnelles × 40 €=1 200 € ; le plafond 80 h permet d'instruire, pas d'engager.

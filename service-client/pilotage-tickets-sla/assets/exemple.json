@@ -1,0 +1,41 @@
+{
+  "base": "minutes_contractuelles",
+  "tickets": [
+    {
+      "code": "T1",
+      "impact": 3,
+      "urgence": 3,
+      "sensible": false,
+      "reponse_cible": 60,
+      "reponse_ecoulee": 90,
+      "reponse_realisee": 45,
+      "resolution_cible": 240,
+      "resolution_ecoulee": 300,
+      "resolution_realisee": null
+    },
+    {
+      "code": "T2",
+      "impact": 1,
+      "urgence": 1,
+      "sensible": false,
+      "reponse_cible": 60,
+      "reponse_ecoulee": 60,
+      "reponse_realisee": null,
+      "resolution_cible": 240,
+      "resolution_ecoulee": 60,
+      "resolution_realisee": null
+    },
+    {
+      "code": "T3",
+      "impact": 1,
+      "urgence": 1,
+      "sensible": true,
+      "reponse_cible": 60,
+      "reponse_ecoulee": 5,
+      "reponse_realisee": null,
+      "resolution_cible": 240,
+      "resolution_ecoulee": 5,
+      "resolution_realisee": null
+    }
+  ]
+}

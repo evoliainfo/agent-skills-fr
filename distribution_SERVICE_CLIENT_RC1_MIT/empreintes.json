@@ -1,0 +1,38 @@
+{
+  "Cas_pratique_Revue_Relation_Client.pdf": {
+    "sha256": "d13ca8fdfe132e82800c52be783b4cad569f621de8924858f9805a92cc698b7a",
+    "octets": 9028
+  },
+  "Guide_installation_et_utilisation_Service_Client.pdf": {
+    "sha256": "a7203be9cc4e2d5c3e89f48c191660803ff18a808e44d8ccf5eb861808b274b3",
+    "octets": 6924
+  },
+  "Notes_de_publication.md": {
+    "sha256": "9a17a4bf8e3b8a83989d21d3e54396a44664b5fe120ecf2555877d5202d69804",
+    "octets": 913
+  },
+  "Pack_Service_Client_RC1.zip": {
+    "sha256": "30e58b4ae5b78861b6cb9da1f57030ab7eb23f7de36c6d0608d84db85631b23a",
+    "octets": 55425
+  },
+  "SC-01_pilotage_tickets_sla_RC1.zip": {
+    "sha256": "1743ae33cd92db92a8ea742394a2d550e5ccb862feb328faa49b523a0de5fc91",
+    "octets": 9649
+  },
+  "SC-02_capacite_cout_service_client_RC1.zip": {
+    "sha256": "c82f0a0faaec2480cc5714062d863c43331e99c068bbd50967c859bba2153966",
+    "octets": 9616
+  },
+  "SC-03_voix_client_satisfaction_RC1.zip": {
+    "sha256": "adc9f0400a9f3e23acc1bba0a0db62e4d24e38000f26c50f0513e1405cc88837",
+    "octets": 9316
+  },
+  "SC-04_retention_revenus_renouvellements_RC1.zip": {
+    "sha256": "b743d3657526508dbd032fa23fd43f9130bcb4985b78dbe4c3c0390133bdf225",
+    "octets": 9205
+  },
+  "SC-05_onboarding_adoption_risque_client_RC1.zip": {
+    "sha256": "e32476575634e314b550e367ad3ba81feef9a675f4ca9520fb55577ad5fdd647",
+    "octets": 10104
+  }
+}

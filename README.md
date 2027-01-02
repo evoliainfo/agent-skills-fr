@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement · 07 : Gestion de projet et PMO · 08 : Marketing et Growth
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement · 07 : Gestion de projet et PMO · 08 : Marketing et Growth · 09 : Service client et Customer Success
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -142,6 +142,22 @@ Préversion RC1 MIT : cinq compétences autonomes de marketing et Growth. 73 tes
 | MG-05 - Attribution marketing et réconciliation | Réconcilier crédits, commandes CRM et déclarations des plateformes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/MG-05_attribution_marketing_reconciliation_RC1.zip) |
 
 [Catalogue](marketing/README.md) · [Benchmark](marketing/recette/benchmark-02-01-2027.md) · [Recette](marketing/recette/recette-rc1.md) · [Protocole pilote](marketing/recette/protocole-pilote.md)
+
+## Collection 09 - Service client et Customer Success
+
+**[Pack complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/Pack_Service_Client_RC1.zip)** · **[Cas pratique Revue client (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/Cas_pratique_Revue_Relation_Client.pdf)** · **[Guide (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/Guide_installation_et_utilisation_Service_Client.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/service-client-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences autonomes de service client et Customer Success. 75 tests de calcul distincts, cinq exemples CLI, benchmark skills.sh et référentiels métier documenté. Pas de validation native, revue indépendante ou de gains réels démontrés.
+
+| Compétence | Décision | ZIP individuel |
+|---|---|---|
+| SC-01 - Pilotage des tickets et SLA | Prioriser les tickets, contrôler délais et escalades | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/SC-01_pilotage_tickets_sla_RC1.zip) |
+| SC-02 - Capacité, backlog et coût du service | Réconcilier la charge, le coût et le renfort nécessaire | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/SC-02_capacite_cout_service_client_RC1.zip) |
+| SC-03 - Voix du client et satisfaction | Mesurer NPS, CSAT, couverture et irritants | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/SC-03_voix_client_satisfaction_RC1.zip) |
+| SC-04 - Rétention et revenus récurrents | Réconcilier MRR, GRR, NRR et pertes des comptes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/SC-04_retention_revenus_renouvellements_RC1.zip) |
+| SC-05 - Onboarding et risque client | Vérifier la valeur client et arbitrer les actions sous capacité | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/service-client-v1.0.0-rc1-mit/SC-05_onboarding_adoption_risque_client_RC1.zip) |
+
+[Catalogue](service-client/README.md) · [Benchmark](service-client/recette/benchmark-02-01-2027.md) · [Recette](service-client/recette/recette-rc1.md) · [Protocole pilote](service-client/recette/protocole-pilote.md)
 
 ## Commencer
 
