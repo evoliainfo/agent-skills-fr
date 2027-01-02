@@ -1,0 +1,30 @@
+{
+  "base": "mrr_net_ht_fin_periode",
+  "devise": "EUR",
+  "periode_debut": "2026-11-30",
+  "periode_fin": "2026-12-31",
+  "controle_debut": 100000,
+  "controle_fin": 130000,
+  "comptes": [
+    {
+      "code": "A",
+      "mrr_debut": 50000,
+      "mrr_fin": 70000
+    },
+    {
+      "code": "B",
+      "mrr_debut": 30000,
+      "mrr_fin": 20000
+    },
+    {
+      "code": "C",
+      "mrr_debut": 20000,
+      "mrr_fin": 0
+    },
+    {
+      "code": "D",
+      "mrr_debut": 0,
+      "mrr_fin": 40000
+    }
+  ]
+}
