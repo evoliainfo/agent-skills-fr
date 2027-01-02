@@ -1,0 +1,58 @@
+{
+  "devise": "EUR",
+  "periode_conversion": "T4_2026",
+  "fenetre_jours": 30,
+  "base": "commandes_uniques_net_ht",
+  "controle_commandes": 100,
+  "controle_revenu": 20000,
+  "parcours_exhaustifs_disjoints": true,
+  "declarations_comparables": true,
+  "parcours": [
+    {
+      "code": "P1",
+      "canaux": [
+        "SOCIAL",
+        "SEARCH"
+      ],
+      "commandes": 40,
+      "revenu_net": 8000
+    },
+    {
+      "code": "P2",
+      "canaux": [
+        "SEARCH"
+      ],
+      "commandes": 30,
+      "revenu_net": 6000
+    },
+    {
+      "code": "P3",
+      "canaux": [
+        "EMAIL",
+        "DIRECT"
+      ],
+      "commandes": 20,
+      "revenu_net": 4000
+    },
+    {
+      "code": "P4",
+      "canaux": [],
+      "commandes": 10,
+      "revenu_net": 2000
+    }
+  ],
+  "plateformes": [
+    {
+      "code": "SEARCH",
+      "commandes_declarees": 80
+    },
+    {
+      "code": "SOCIAL",
+      "commandes_declarees": 50
+    },
+    {
+      "code": "EMAIL",
+      "commandes_declarees": 20
+    }
+  ]
+}

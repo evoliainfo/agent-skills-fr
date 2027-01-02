@@ -1,0 +1,22 @@
+{
+  "base": "ab_fixe_50_50_independant",
+  "taux_reference": 0.1,
+  "effet_detectable": 0.02,
+  "effet_min_utile": 0.005,
+  "hausse_max_garde_fou": 0.008,
+  "effectif_planifie_par_bras": 10000,
+  "duree_plan_atteinte": true,
+  "analyse_prevue": true,
+  "randomisation_confirmee": true,
+  "donnees_valides": true,
+  "A": {
+    "n": 10000,
+    "succes": 1000,
+    "evenements_indesirables": 200
+  },
+  "B": {
+    "n": 10000,
+    "succes": 1300,
+    "evenements_indesirables": 210
+  }
+}

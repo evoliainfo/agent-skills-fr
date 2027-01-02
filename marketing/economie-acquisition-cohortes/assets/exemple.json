@@ -1,0 +1,60 @@
+{
+  "devise": "EUR",
+  "horizon_mois": 3,
+  "base": "nouveaux_clients_cohortes_couts_complets",
+  "cohortes": [
+    {
+      "code": "A",
+      "nouveaux_clients": 60,
+      "controle_clients": 60,
+      "cout_marketing": 8000,
+      "cout_vente": 4000,
+      "controle_acquisition": 12000,
+      "horizon_complet": true,
+      "mois": [
+        {
+          "mois": 1,
+          "revenu_net": 6000,
+          "cout_variable": 3000
+        },
+        {
+          "mois": 2,
+          "revenu_net": 5000,
+          "cout_variable": 2500
+        },
+        {
+          "mois": 3,
+          "revenu_net": 4000,
+          "cout_variable": 2000
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "nouveaux_clients": 25,
+      "controle_clients": 25,
+      "cout_marketing": 7000,
+      "cout_vente": 3000,
+      "controle_acquisition": 10000,
+      "horizon_complet": true,
+      "mois": [
+        {
+          "mois": 1,
+          "revenu_net": 6000,
+          "cout_variable": 2000
+        },
+        {
+          "mois": 2,
+          "revenu_net": 6000,
+          "cout_variable": 2000
+        },
+        {
+          "mois": 3,
+          "revenu_net": 6000,
+          "cout_variable": 2000
+        }
+      ]
+    }
+  ],
+  "cohortes_disjointes": true
+}

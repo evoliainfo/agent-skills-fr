@@ -1,0 +1,30 @@
+{
+  "devise": "EUR",
+  "unite": "personnes_uniques",
+  "fenetre_complete": true,
+  "cohorte_imbriquee": true,
+  "controle_entree": 10000,
+  "controle_final": 100,
+  "etapes": [
+    {
+      "code": "VISIT",
+      "volume": 10000
+    },
+    {
+      "code": "FORM",
+      "volume": 1000
+    },
+    {
+      "code": "LEAD",
+      "volume": 400
+    },
+    {
+      "code": "CLIENT",
+      "volume": 100
+    }
+  ],
+  "cible_etape": "LEAD",
+  "taux_cible": 0.5,
+  "marge_par_conversion": 200,
+  "cout_changement": 3000
+}
