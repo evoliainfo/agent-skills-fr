@@ -1,0 +1,57 @@
+{
+  "devise": "EUR",
+  "periode": "T1_2027",
+  "base": "attribution_non_causale_et_scenarios_incrementaux",
+  "budget_additionnel_max": 5000,
+  "couts_reconcilies": true,
+  "campagnes": [
+    {
+      "code": "A",
+      "depense_media": 5000,
+      "cout_hors_media": 500,
+      "revenu_attribue": 20000,
+      "cout_variable_attribue": 16000,
+      "commandes_attribuees": 100
+    },
+    {
+      "code": "B",
+      "depense_media": 5000,
+      "cout_hors_media": 500,
+      "revenu_attribue": 15000,
+      "cout_variable_attribue": 7500,
+      "commandes_attribuees": 75
+    }
+  ],
+  "scenarios": [
+    {
+      "code": "S0",
+      "campagne": "B",
+      "depense_media_add": 0,
+      "cout_hors_media_add": 0,
+      "revenu_add": 0,
+      "cout_variable_add": 0,
+      "capacite_ok": true,
+      "base_prevision": "hypothese"
+    },
+    {
+      "code": "S1",
+      "campagne": "A",
+      "depense_media_add": 3000,
+      "cout_hors_media_add": 200,
+      "revenu_add": 10000,
+      "cout_variable_add": 8000,
+      "capacite_ok": true,
+      "base_prevision": "hypothese"
+    },
+    {
+      "code": "S2",
+      "campagne": "B",
+      "depense_media_add": 3000,
+      "cout_hors_media_add": 200,
+      "revenu_add": 9000,
+      "cout_variable_add": 4500,
+      "capacite_ok": true,
+      "base_prevision": "hypothese"
+    }
+  ]
+}

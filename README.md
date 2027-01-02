@@ -2,7 +2,7 @@
 
 Des compétences métier en français pour les assistants IA : instructions, méthodes de travail, références et calculateurs spécialisés.
 
-[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement · 07 : Gestion de projet et PMO
+[Licence MIT](LICENSE) · Gratuit · Collections 01 : Finance & contrôle de gestion · 02 : Ressources humaines · 03 : Délégués pharmaceutiques · 04 : Direction régionale pharma · 05 : Direction commerciale · 06 : Achats et approvisionnement · 07 : Gestion de projet et PMO · 08 : Marketing et Growth
 
 > **Préversion 1.0.0-rc3 — édition MIT.** Les tests natifs d'installation et de déclenchement dans Claude, Cowork et ChatGPT restent à réaliser. Les résultats doivent être vérifiés avant usage professionnel.
 
@@ -126,6 +126,22 @@ Préversion RC1 MIT : cinq compétences autonomes pour le pilotage des projets e
 | GP-05 - Arbitrage du portefeuille et capacité | Comparer scénarios à budget et capacité finis | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/pmo-v1.0.0-rc1-mit/GP-05_arbitrage_portefeuille_pmo_RC1.zip) |
 
 [Catalogue](pmo/README.md) · [Benchmark](pmo/recette/benchmark-01-01-2027.md) · [Recette](pmo/recette/recette-rc1.md) · [Protocole pilote](pmo/recette/protocole-pilote.md)
+
+## Collection 08 - Marketing et Growth
+
+**[Pack complet (ZIP)](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/Pack_Marketing_RC1.zip)** · **[Cas pratique Revue Growth (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/Cas_pratique_Revue_Growth.pdf)** · **[Guide (PDF)](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/Guide_installation_et_utilisation_Marketing.pdf)** · **[Notes de publication](https://github.com/evoliainfo/agent-skills-fr/releases/tag/marketing-v1.0.0-rc1-mit)**
+
+Préversion RC1 MIT : cinq compétences autonomes de marketing et Growth. 73 tests de calcul distincts, cinq exemples CLI, benchmark skills.sh et référentiels métier documenté. Pas de validation native, revue indépendante ou de gains réels démontrés.
+
+| Compétence | Décision | ZIP individuel |
+|---|---|---|
+| MG-01 - Économie de l’acquisition et cohortes | Comparer CAC complet, contribution et récupération à horizon observé | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/MG-01_economie_acquisition_cohortes_RC1.zip) |
+| MG-02 - Rentabilité des campagnes et budget | Calculer contribution attribuée, seuil de ROAS et scénarios budgétaires | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/MG-02_rentabilite_campagnes_budget_RC1.zip) |
+| MG-03 - Diagnostic du funnel et conversion | Quantifier les fuites et le seuil de rentabilité d’une amélioration | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/MG-03_diagnostic_funnel_conversion_RC1.zip) |
+| MG-04 - Expérimentation et décision A/B | Dimensionner le test, contrôler SRM, incertitude et garde-fou | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/MG-04_experimentation_ab_marketing_RC1.zip) |
+| MG-05 - Attribution marketing et réconciliation | Réconcilier crédits, commandes CRM et déclarations des plateformes | [Télécharger](https://github.com/evoliainfo/agent-skills-fr/releases/download/marketing-v1.0.0-rc1-mit/MG-05_attribution_marketing_reconciliation_RC1.zip) |
+
+[Catalogue](marketing/README.md) · [Benchmark](marketing/recette/benchmark-02-01-2027.md) · [Recette](marketing/recette/recette-rc1.md) · [Protocole pilote](marketing/recette/protocole-pilote.md)
 
 ## Commencer
 

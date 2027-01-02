@@ -1,0 +1,38 @@
+{
+  "Cas_pratique_Revue_Growth.pdf": {
+    "sha256": "9689f8e6d299818b8a345a53aed390d14c24e6cb70256fccbbc7440493d41c9f",
+    "octets": 9732
+  },
+  "Guide_installation_et_utilisation_Marketing.pdf": {
+    "sha256": "f76bef9d5088bf65edaabc6ebb8ee1d397b3a03a75b75ba0efdca1eb63374820",
+    "octets": 7010
+  },
+  "MG-01_economie_acquisition_cohortes_RC1.zip": {
+    "sha256": "a764679bce3c7e0aabf68b5e1c65c4345731e3f2b7d5c023df6ca85e7cd2ce91",
+    "octets": 10297
+  },
+  "MG-02_rentabilite_campagnes_budget_RC1.zip": {
+    "sha256": "55f2a3cbbf2b4f18eb6038ac003b9294d605bd1c36972d681f4c402e0530c92e",
+    "octets": 10122
+  },
+  "MG-03_diagnostic_funnel_conversion_RC1.zip": {
+    "sha256": "cd0025b07a6630b38dca384d8012f8e4b3dccd26e415443624a5351892262b40",
+    "octets": 9889
+  },
+  "MG-04_experimentation_ab_marketing_RC1.zip": {
+    "sha256": "742642f842452f908192eacf3e7caa94b606e0136e125f8e6fc8fa5e46e84656",
+    "octets": 10512
+  },
+  "MG-05_attribution_marketing_reconciliation_RC1.zip": {
+    "sha256": "05fd62e5989df159e436b90d87cab618fd8ce3435b8e15b77252b4848cf92a2d",
+    "octets": 10098
+  },
+  "Notes_de_publication.md": {
+    "sha256": "721ba74243a02bb55af03af53e41346dfd4515b540429b9a2955dc92c7420df5",
+    "octets": 886
+  },
+  "Pack_Marketing_RC1.zip": {
+    "sha256": "7ef0fde6fbcc6c5bb517fc3a939faff2705d589cff584d365936397a3d30eaa5",
+    "octets": 58880
+  }
+}

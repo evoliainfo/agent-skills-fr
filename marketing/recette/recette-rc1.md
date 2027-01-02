@@ -1,0 +1,5 @@
+# Recette RC1 — 2 janvier 2027
+
+73 tests distincts (MG-01 16, MG-02 14, MG-03 14, MG-04 15, MG-05 14). Les 71 tests initiaux écrits avant implémentation ont tous échoué par assertion sur squelettes après amélioration des assertions pour éviter erreurs de clé ; ajout d'un contrôle de chevauchement cohortes avant calculateur (72e test, échec sur squelette). Correction CPA pour dépense média nulle après échec observé ; régression supplémentaire 73e test : 0 client et 0 coût n'a pas de délai de récupération, échec puis correction et réussite. Cas positifs, cohortes immatures, contrôles non réconciliés, dénominateurs nuls, budgets, capacité, données aval inconnues, faible effectif, SRM, garde-fou, réconciliation des crédits et expositions non causales.
+
+Cinq exemples CLI exécutés sur cas fictifs. Contrôles frontmatter, références internes, identité source/ZIP, tests extraits et empreintes. Pas de test natif d'installation/déclenchement, revue marketing/finance/statistique indépendante ni mesure de gain réel. Aucune dépense, connexion publicitaire, collecte ou mutation live.
